@@ -1,0 +1,1023 @@
+{
+  "assignment": {
+    "id": "whu-6310",
+    "title": "第7章作业1【选择题】",
+    "platformAssignmentId": "6310",
+    "url": "https://cslabcg.whu.edu.cn/assignment/index.jsp?assignID=6310",
+    "importedAt": "2026-11-28",
+    "questionIds": [
+      "Q0181",
+      "Q0210",
+      "Q0211",
+      "Q0201",
+      "Q0212",
+      "Q0246",
+      "Q0204",
+      "Q0172",
+      "Q0206",
+      "Q0346",
+      "Q0196",
+      "Q0207",
+      "Q0197",
+      "Q0198",
+      "Q0200",
+      "Q0202",
+      "Q0177",
+      "Q0178",
+      "Q0203",
+      "Q0179",
+      "Q0345",
+      "Q0349",
+      "Q0350",
+      "Q0351",
+      "Q0353",
+      "Q0352",
+      "Q0115",
+      "Q0116",
+      "Q0117",
+      "Q0118",
+      "Q0347",
+      "Q0120",
+      "Q0348",
+      "Q0137",
+      "Q0139",
+      "Q0173",
+      "Q0154",
+      "Q0176",
+      "Q0141",
+      "Q0205",
+      "Q0142",
+      "Q0143",
+      "Q0208",
+      "Q0145",
+      "Q0144",
+      "Q0209",
+      "Q0138",
+      "Q0175",
+      "Q0148",
+      "Q0344",
+      "Q0155",
+      "Q0156",
+      "Q0140",
+      "Q0119",
+      "Q0158",
+      "Q0159",
+      "Q0213",
+      "Q0161",
+      "Q0199",
+      "Q0160",
+      "Q0162",
+      "Q0171",
+      "Q0157"
+    ],
+    "sourceFile": "data/assignments/6310.json"
+  },
+  "note": "63道题逐页从Safari当前作业读取，均与原题库相同平台题目ID匹配，复用稳定题号；当前作业页未公开答案。",
+  "questions": [
+    {
+      "number": 1,
+      "questionId": "Q0181",
+      "sourceId": "19723",
+      "title": "KAOYAN_CH2T18",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=1&assignID=6310",
+      "bodyHtml": "<div><p>18. 为解决计算机主机与打印机之间速度不匹配问题，通常设置一个打印数据缓冲区，主机将要输出的数据依次写入该缓冲区，而打印机则依次从该缓冲区中取出数据。该缓冲区的逻辑结构应该是(<span class=\"blank\">____</span>)。(全国联考 2009 年)<br></p><p>A.  栈<br></p><p>B.  队列<br></p><p>C.  树<br></p><p>D.  图<br></p></div>",
+      "text": "18. 为解决计算机主机与打印机之间速度不匹配问题，通常设置一个打印数据缓冲区，主机将要输出的数据依次写入该缓冲区，而打印机则依次从该缓冲区中取出数据。该缓冲区的逻辑结构应该是(____)。(全国联考 2009 年)\nA.  栈\nB.  队列\nC.  树\nD.  图",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 2,
+      "questionId": "Q0210",
+      "sourceId": "19675",
+      "title": "KAOYAN_CH3T4",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=2&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>若三叉树T中有244个结点（叶子结点的高度是1），则T的高度至少是<span class=\"blank\">____</span><br>A. 8 <br>B.  7<br>C.  6<br>D. 5</p></div></div></div></div>",
+      "text": "若三叉树T中有244个结点（叶子结点的高度是1），则T的高度至少是____\nA. 8 \nB.  7\nC.  6\nD. 5",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 3,
+      "questionId": "Q0211",
+      "sourceId": "19673",
+      "title": "KAOYAN_CH3T3",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=3&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>若结点p和q在二叉树T的中序遍历序列中相邻，且p在q之前，则下列说法不可能正确的是<span class=\"blank\">____</span><br>\t1. q是p的双亲<br>\t2. q是p的右孩子<br>\t3. q是p的右兄弟<br>\t4. q是p的双亲的双亲<br>A. 仅1<br>B. 仅3<br>C. 仅2,3<br>D. 仅2,4</p></div></div></div></div>",
+      "text": "若结点p和q在二叉树T的中序遍历序列中相邻，且p在q之前，则下列说法不可能正确的是____\n\t1. q是p的双亲\n\t2. q是p的右孩子\n\t3. q是p的右兄弟\n\t4. q是p的双亲的双亲\nA. 仅1\nB. 仅3\nC. 仅2,3\nD. 仅2,4",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 4,
+      "questionId": "Q0201",
+      "sourceId": "19687",
+      "title": "KAOYAN_CH3T42",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=4&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>14.[上海科技大学2019年] 满二叉树的所有中间节点都有两个孩子节点。一个有500个叶子节点的满二叉树有多少个中间节点？(<span class=\"blank\">____</span>)<br></p><p>A.  250<br></p><p>B.  499<br></p><p>C.  500<br></p><p>D.  501<br></p><p>E.  1000<br></p></div>",
+      "text": "14.[上海科技大学2019年] 满二叉树的所有中间节点都有两个孩子节点。一个有500个叶子节点的满二叉树有多少个中间节点？(____)\nA.  250\nB.  499\nC.  500\nD.  501\nE.  1000",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "本题用“满二叉树”指每个分支结点均有两个孩子的正则二叉树。若严格采用课程中所有层均满的定义，500不是2的幂，题设不成立；按题目明示的分支条件选B。"
+    },
+    {
+      "number": 5,
+      "questionId": "Q0212",
+      "sourceId": "19671",
+      "title": "KAOYAN_CH3T2",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=5&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>已知一个二叉树共有6个结点，其中有3个叶子结点，且3个叶子结点均为右孩子结点，其后序遍历序列是f,d,b,e,c,a，则其前序遍历序列是<span class=\"blank\">____</span><br>A. a,e,d,f,b,c<br>B. a,c,e,b,d,f<br>C. c,a,b,e,f,d<br>D. d,f,e,b,a,c</p></div></div></div></div>",
+      "text": "已知一个二叉树共有6个结点，其中有3个叶子结点，且3个叶子结点均为右孩子结点，其后序遍历序列是f,d,b,e,c,a，则其前序遍历序列是____\nA. a,e,d,f,b,c\nB. a,c,e,b,d,f\nC. c,a,b,e,f,d\nD. d,f,e,b,a,c",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 6,
+      "questionId": "Q0246",
+      "sourceId": "19497",
+      "title": "数据结构类型判断",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=6&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>21.<span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mtext>[昆明理工大学 2021 年]</mtext></mrow></semantics></math></span> 以下数据结构中哪一个是非线性结构? (<span class=\"blank\">____</span>)<br><br></p><p>A.  队列<br></p><p>B.  栈<br></p><p>C.  线性表<br></p><p>D.  二叉树<br><br></p></div>",
+      "text": "21.[昆明理工大学 2021 年] 以下数据结构中哪一个是非线性结构? (____)\nA.  队列\nB.  栈\nC.  线性表\nD.  二叉树",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 7,
+      "questionId": "Q0204",
+      "sourceId": "19684",
+      "title": "KAOYAN_CH3T45",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=7&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>17.[上海海事大学2016年] 假定一棵三叉树的节点数为50，则它的最小高度为(<span class=\"blank\">____</span>)。<br></p><p>A.  3<br></p><p>B.  4<br></p><p>C.  5<br></p><p>D.  6<br></p></div>",
+      "text": "17.[上海海事大学2016年] 假定一棵三叉树的节点数为50，则它的最小高度为(____)。\nA.  3\nB.  4\nC.  5\nD.  6",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 8,
+      "questionId": "Q0172",
+      "sourceId": "19732",
+      "title": "KAOYAN_CH3T20",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=8&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>20. 若对如下图所示的二叉树进行中序线索化，则节点 x 的左、右线索指向的节点分别是(<span><span class=\"blank\">____</span></span>)<br></p><p>A.  e, c<br></p><p>B.  e, a<br></p><p>C.  d, c<br></p><p>D.  b, a<br></p><p><img src=\"assets/071b2fb5f8a5aff6.png\" alt=\"blob.png\" loading=\"lazy\"></p></div>",
+      "text": "20. 若对如下图所示的二叉树进行中序线索化，则节点 x 的左、右线索指向的节点分别是(____)\nA.  e, c\nB.  e, a\nC.  d, c\nD.  b, a",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "原归档的答案D与配图一致，但原解析末句误写“A选项正确”，已补充纠正解析，判题答案未改变。"
+    },
+    {
+      "number": 9,
+      "questionId": "Q0206",
+      "sourceId": "19679",
+      "title": "KAOYAN_CH3T8",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=9&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>对于任意一棵高度为5且有10个结点的二叉树，若采用顺序存储结构，每个结点占1个存储单元（仅存放结点的数据信息），则存放该二叉树需要的存储单元的数量至少是<span class=\"blank\">____</span><br>A. 31<br>B. 16<br>C. 15<br>D. 10</p></div></div></div></div>",
+      "text": "对于任意一棵高度为5且有10个结点的二叉树，若采用顺序存储结构，每个结点占1个存储单元（仅存放结点的数据信息），则存放该二叉树需要的存储单元的数量至少是____\nA. 31\nB. 16\nC. 15\nD. 10",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "31是为所有可能树形预留空间的容量，不是每一棵具体树必需的格数。"
+    },
+    {
+      "number": 10,
+      "questionId": "Q0346",
+      "sourceId": "6169",
+      "title": "一颗完全二叉树上有1001个结点",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=10&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>一颗完全二叉树上有1001个结点，其中叶子结点的个数是<span class=\"blank\">____</span><br>A.250<br>B.501<br> C.254<br> D.505<br></p></div>",
+      "text": "一颗完全二叉树上有1001个结点，其中叶子结点的个数是____\nA.250\nB.501\n C.254\n D.505",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 11,
+      "questionId": "Q0196",
+      "sourceId": "19692",
+      "title": "KAOYAN_CH3T37",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=11&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>9.[昆明理工大学2021年] 二叉树的第 k 层上最多含有节点数为(<span class=\"blank\">____</span>)。<br></p><p>A.  2^k<br></p><p>B.  2^(k-1)-1<br></p><p>C.  2^(k-1)<br></p><p>D.  2^k-1<br></p></div>",
+      "text": "9.[昆明理工大学2021年] 二叉树的第 k 层上最多含有节点数为(____)。\nA.  2^k\nB.  2^(k-1)-1\nC.  2^(k-1)\nD.  2^k-1",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 12,
+      "questionId": "Q0207",
+      "sourceId": "19678",
+      "title": "KAOYAN_CH3T7",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=12&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>若某二叉树有5个叶子结点，权值分别是10,12,16,21,30，则其中最小的带权路径长度是<span class=\"blank\">____</span><br>A. 89<br>B. 200<br>C. 208<br>D. 289</p></div></div></div></div>",
+      "text": "若某二叉树有5个叶子结点，权值分别是10,12,16,21,30，则其中最小的带权路径长度是____\nA. 89\nB. 200\nC. 208\nD. 289",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 13,
+      "questionId": "Q0197",
+      "sourceId": "19691",
+      "title": "KAOYAN_CH3T38",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=13&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>10.[河北师范大学2020年] 若一棵高度为6的完全二叉树的第6层有3个叶子节点，则该二叉树叶节点数目是(<span class=\"blank\">____</span>)。<br></p><p>A.  17<br></p><p>B.  18<br></p><p>C.  19<br></p><p>D.  20<br></p></div>",
+      "text": "10.[河北师范大学2020年] 若一棵高度为6的完全二叉树的第6层有3个叶子节点，则该二叉树叶节点数目是(____)。\nA.  17\nB.  18\nC.  19\nD.  20",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 14,
+      "questionId": "Q0198",
+      "sourceId": "19690",
+      "title": "KAOYAN_CH3T39",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=14&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>11.[暨南大学2020年] 若一棵二叉树具有15个度为2的节点，10个度为1的节点，则度为0的节点个数是(<span class=\"blank\">____</span>)。<br></p><p>A.  16<br></p><p>B.  25<br></p><p>C.  40<br></p><p>D.  不确定<br></p></div>",
+      "text": "11.[暨南大学2020年] 若一棵二叉树具有15个度为2的节点，10个度为1的节点，则度为0的节点个数是(____)。\nA.  16\nB.  25\nC.  40\nD.  不确定",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 15,
+      "questionId": "Q0200",
+      "sourceId": "19688",
+      "title": "KAOYAN_CH3T41",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=15&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>13.[广东财经大学2021年] 按照从上至下、由左至右的顺序依次编号，深度为7的完全二叉树编号最大的叶节点编号是(<span class=\"blank\">____</span>)。<br></p><p>A.  63<br></p><p>B.  64<br></p><p>C.  126<br></p><p>D.  127<br></p></div>",
+      "text": "13.[广东财经大学2021年] 按照从上至下、由左至右的顺序依次编号，深度为7的完全二叉树编号最大的叶节点编号是(____)。\nA.  63\nB.  64\nC.  126\nD.  127",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "深度只能确定最大可能编号127，不能确定具体完全二叉树的最大编号。"
+    },
+    {
+      "number": 16,
+      "questionId": "Q0202",
+      "sourceId": "19686",
+      "title": "KAOYAN_CH3T43",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=16&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>15.[烟台大学2019年] 已知二叉树中叶子数为40，仅有一个孩子的节点数为20，则总节点数为(<span class=\"blank\">____</span>)。<br></p><p>A.  91<br></p><p>B.  92<br></p><p>C.  98<br></p><p>D.  99<br></p></div>",
+      "text": "15.[烟台大学2019年] 已知二叉树中叶子数为40，仅有一个孩子的节点数为20，则总节点数为(____)。\nA.  91\nB.  92\nC.  98\nD.  99",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 17,
+      "questionId": "Q0177",
+      "sourceId": "19727",
+      "title": "KAOYAN_CH3T25",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=17&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>25. 若一棵二叉树的前序遍历序列为 a, e, b, d, c，后序遍历序列为 b, c, d, e, a，则根节点的孩子节点(<span><span class=\"blank\">____</span></span>)。<br></p><p>A.  只有 e<br></p><p>B.  有 e, b<br></p><p>C.  有 e, c<br></p><p>D.  无法确定<br></p><p><br></p></div>",
+      "text": "25. 若一棵二叉树的前序遍历序列为 a, e, b, d, c，后序遍历序列为 b, c, d, e, a，则根节点的孩子节点(____)。\nA.  只有 e\nB.  有 e, b\nC.  有 e, c\nD.  无法确定",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 18,
+      "questionId": "Q0178",
+      "sourceId": "19726",
+      "title": "KAOYAN_CH3T26",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=18&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>26. 若一棵完全二叉树有 768 个节点，则该二叉树中叶节点的个数是(<span><span class=\"blank\">____</span></span>)。<br></p><p>A.  257<br></p><p>B.  258<br></p><p>C.  384<br></p><p>D.  385<br></p><p><br></p></div>",
+      "text": "26. 若一棵完全二叉树有 768 个节点，则该二叉树中叶节点的个数是(____)。\nA.  257\nB.  258\nC.  384\nD.  385",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 19,
+      "questionId": "Q0203",
+      "sourceId": "19685",
+      "title": "KAOYAN_CH3T44",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=19&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>16.[电子科技大学2014年] 一棵非空的二叉树的先序遍历序列与后序遍历序列正好相反，则该二叉树一定是(<span class=\"blank\">____</span>)。<br></p><p>A.  完全二叉树<br></p><p>B.  只有一个节点<br></p><p>C.  高度等于其节点数<br></p><p>D.  二叉排序树<br></p></div>",
+      "text": "16.[电子科技大学2014年] 一棵非空的二叉树的先序遍历序列与后序遍历序列正好相反，则该二叉树一定是(____)。\nA.  完全二叉树\nB.  只有一个节点\nC.  高度等于其节点数\nD.  二叉排序树",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 20,
+      "questionId": "Q0179",
+      "sourceId": "19725",
+      "title": "KAOYAN_CH3T27",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=20&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>27. 若一棵二叉树的前序遍历序列和后序遍历序列分别为 1,2,3,4 和 4,3,2,1，则该二叉树的中序遍历序列不会是(<span><span class=\"blank\">____</span></span>)。<br></p><p>A.  1,2,3,4<br></p><p>B.  2,3,4,1<br></p><p>C.  3,2,4,1<br></p><p>D.  4,3,2,1<br></p><p><br></p></div>",
+      "text": "27. 若一棵二叉树的前序遍历序列和后序遍历序列分别为 1,2,3,4 和 4,3,2,1，则该二叉树的中序遍历序列不会是(____)。\nA.  1,2,3,4\nB.  2,3,4,1\nC.  3,2,4,1\nD.  4,3,2,1",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 21,
+      "questionId": "Q0345",
+      "sourceId": "6170",
+      "title": "某二叉树的先序序列和后序序列正好相反",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=21&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>某二叉树的先序序列和后序序列正好相反，则该二叉树一定是<span class=\"blank\">____</span><br>A.空或者只有一个结点<br>B.完全二叉树<br> C.二叉排序树<br> D.高度等于其结点数<br></p></div>",
+      "text": "某二叉树的先序序列和后序序列正好相反，则该二叉树一定是____\nA.空或者只有一个结点\nB.完全二叉树\n C.二叉排序树\n D.高度等于其结点数",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 22,
+      "questionId": "Q0349",
+      "sourceId": "6144",
+      "title": "一棵树度为10",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=22&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>一棵树度为10，结点个数为n（n&gt;100）的树采用孩子链存储结构时，其中非空指针域数占总指针域数的比例约为<span class=\"blank\">____</span><br>A.5%<br>B.10%<br> C.20%<br> D.50%<br></p></div>",
+      "text": "一棵树度为10，结点个数为n（n>100）的树采用孩子链存储结构时，其中非空指针域数占总指针域数的比例约为____\nA.5%\nB.10%\n C.20%\n D.50%",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "解析采用每结点固定10个孩子指针的存储约定；可变长孩子链并非此计算方式。"
+    },
+    {
+      "number": 23,
+      "questionId": "Q0350",
+      "sourceId": "6143",
+      "title": "若三次树中有a个结点度为1",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=23&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>若三次树中有a个结点度为1，b个结点度为2，c个结点度为3，则该树有<span class=\"blank\">____</span>个叶子结点<br>A.1+2b+3c<br>B.b+2c<br> C.1+b+2c<br> D.2b+3c<br></p></div>",
+      "text": "若三次树中有a个结点度为1，b个结点度为2，c个结点度为3，则该树有____个叶子结点\nA.1+2b+3c\nB.b+2c\n C.1+b+2c\n D.2b+3c",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 24,
+      "questionId": "Q0351",
+      "sourceId": "6142",
+      "title": "若一棵树有n个结点的树",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=24&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>若一棵有n个结点的树，其中所有分支结点的度均为k，该树中的叶子结点个数是<span class=\"blank\">____</span><br>A.n(k-1)/k<br>B.n-k<br> C.(n+1)/k<br> D.(nk-n+1)/k<br></p></div>",
+      "text": "若一棵有n个结点的树，其中所有分支结点的度均为k，该树中的叶子结点个数是____\nA.n(k-1)/k\nB.n-k\n C.(n+1)/k\n D.(nk-n+1)/k",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 25,
+      "questionId": "Q0353",
+      "sourceId": "6136",
+      "title": "树的性质",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=25&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p><span>将森林</span><span>F</span><span>转换成对应的二叉树T，F</span><span>中叶结点的个数等于</span><span class=\"blank\">____</span><br>A.T中叶结点的个数<br>B.T中度为1的结点的个数<br> C.T中左孩子指针为空的结点个数<br> D.T中右孩子指针为空的结点个数<br></p></div>",
+      "text": "将森林F转换成对应的二叉树T，F中叶结点的个数等于____\nA.T中叶结点的个数\nB.T中度为1的结点的个数\n C.T中左孩子指针为空的结点个数\n D.T中右孩子指针为空的结点个数",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 26,
+      "questionId": "Q0352",
+      "sourceId": "6141",
+      "title": "树的性质",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=26&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>度为4，高度为h的树，<span class=\"blank\">____</span><br>A.至少有h+3个结点<br>B.最多有4h个结点<br> C.至少有h+4个结点</p><p>D.最多有4<sup>h</sup>-1个结点<br></p></div>",
+      "text": "度为4，高度为h的树，____\nA.至少有h+3个结点\nB.最多有4h个结点\n C.至少有h+4个结点\nD.最多有4h-1个结点",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 27,
+      "questionId": "Q0115",
+      "sourceId": "19834",
+      "title": "KAOYAN_CH3T46",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=27&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>46.[广东工业大学2017年]深度为6的二叉树最多有(<span class=\"blank\">____</span>)个节点。<br><p>A.  32<br></p><p>B.  31<br></p><p>C.  64<br></p><p>D.  63<br></p></div>",
+      "text": "46.[广东工业大学2017年]深度为6的二叉树最多有(____)个节点。\nA.  32\nB.  31\nC.  64\nD.  63",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 28,
+      "questionId": "Q0116",
+      "sourceId": "19833",
+      "title": "KAOYAN_CH3T47",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=28&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>47.[中国科学院大学2015年]有n(n&gt;0)个分支节点的满二叉树的深度是(<span class=\"blank\">____</span>)。<br><p>A.  \\(n^{2}-1\\)<br></p><p>B.  \\(\\log_{2}(n + 1)+1\\)<br></p><p>C.  \\(\\log_{2}(n+1)\\)<br></p><p>D.  \\(\\log_{2}(n - 1)\\)<br></p></div>",
+      "text": "47.[中国科学院大学2015年]有n(n>0)个分支节点的满二叉树的深度是(____)。\nA.  \\(n^{2}-1\\)\nB.  \\(\\log_{2}(n + 1)+1\\)\nC.  \\(\\log_{2}(n+1)\\)\nD.  \\(\\log_{2}(n - 1)\\)",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 29,
+      "questionId": "Q0117",
+      "sourceId": "19832",
+      "title": "KAOYAN_CH3T48",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=29&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>48.[武汉科技大学2016年]二叉树先序遍历在x之前，后序遍历在y之后，则x是y的(<span class=\"blank\">____</span>)。<br><p>A. 左兄弟<br></p><p>B. 右兄弟<br></p><p>C. 祖先<br></p><p>D. 后裔<br></p></div>",
+      "text": "48.[武汉科技大学2016年]二叉树先序遍历在x之前，后序遍历在y之后，则x是y的(____)。\nA. 左兄弟\nB. 右兄弟\nC. 祖先\nD. 后裔",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "当前页面题干缺少主语、比较对象，无法按原文字面唯一推断。结合原归档答案C，按“先序中x在y之前、后序中x在y之后”理解；x为y的祖先。"
+    },
+    {
+      "number": 30,
+      "questionId": "Q0118",
+      "sourceId": "19831",
+      "title": "KAOYAN_CH3T49",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=30&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>49.[广东工业大学2017年]已知某二叉树的中序遍历序列是D,E,A,B,C，前序遍历序列是B,A,E,D,C，则其后序遍历序列是(<span class=\"blank\">____</span>)。<br><p>A. D,E,A,C,B<br></p><p>B. D,E,B,A,C<br></p><p>C. B,A,E,C,D<br></p><p>D. B,D,A,E,C<br></p></div>",
+      "text": "49.[广东工业大学2017年]已知某二叉树的中序遍历序列是D,E,A,B,C，前序遍历序列是B,A,E,D,C，则其后序遍历序列是(____)。\nA. D,E,A,C,B\nB. D,E,B,A,C\nC. B,A,E,C,D\nD. B,D,A,E,C",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 31,
+      "questionId": "Q0347",
+      "sourceId": "6168",
+      "title": "如果将一棵有序树T转换为二叉树B",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=31&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>如果将一棵有序树T转换为二叉树B，那么T中结点的层次序列对应B的<span class=\"blank\">____</span>序列<br>A.先序遍历<br>B.中序遍历<br> C.层次遍历<br> D.以上都不对<br></p></div>",
+      "text": "如果将一棵有序树T转换为二叉树B，那么T中结点的层次序列对应B的____序列\nA.先序遍历\nB.中序遍历\n C.层次遍历\n D.以上都不对",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 32,
+      "questionId": "Q0120",
+      "sourceId": "19829",
+      "title": "KAOYAN_CH3T52",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=32&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>52.[中国科学院大学2015年]一棵二叉树的前序遍历序列为A,B,C,D,E,F,G，它的中序遍历序列可能是(<span class=\"blank\">____</span>)。<br><p>A. C,A,B,D,E,F,G<br></p><p>B. A,B,C,D,E,F,G<br></p><p>C. D,A,C,E,B,F,G<br></p><p>D. A,D,F,C,E,G,B<br></p></div>",
+      "text": "52.[中国科学院大学2015年]一棵二叉树的前序遍历序列为A,B,C,D,E,F,G，它的中序遍历序列可能是(____)。\nA. C,A,B,D,E,F,G\nB. A,B,C,D,E,F,G\nC. D,A,C,E,B,F,G\nD. A,D,F,C,E,G,B",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 33,
+      "questionId": "Q0348",
+      "sourceId": "6145",
+      "title": "设森林F对应的二叉树为B",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=33&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>设森林F对应的二叉树为B，B有m个结点，B的根结点为p，p的右子树结点个数为n，森林F中第一棵树的结点个数是<span class=\"blank\">____</span><br>A.m-n<br>B.m-n-1<br> C.n+1<br> D.条件不足，无法确定<br></p></div>",
+      "text": "设森林F对应的二叉树为B，B有m个结点，B的根结点为p，p的右子树结点个数为n，森林F中第一棵树的结点个数是____\nA.m-n\nB.m-n-1\n C.n+1\n D.条件不足，无法确定",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 34,
+      "questionId": "Q0137",
+      "sourceId": "19775",
+      "title": "KAOYAN_CH3T28",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=34&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>28. (全国联考2011年)已知一棵有 2 011 个节点的树，其中节点个数为 116，该树对应的二叉树中无右孩子的节点个数是(<span class=\"blank\">____</span>)。<br></p><p>A.  115<br></p><p>B.  116<br></p><p>C.  1 895<br></p><p>D.  1 896<br></p></div>",
+      "text": "28. (全国联考2011年)已知一棵有 2 011 个节点的树，其中节点个数为 116，该树对应的二叉树中无右孩子的节点个数是(____)。\nA.  115\nB.  116\nC.  1 895\nD.  1 896",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "题干“其中节点个数为116”漏掉了叶结点的限定；原解析按116个叶结点处理。"
+    },
+    {
+      "number": 35,
+      "questionId": "Q0139",
+      "sourceId": "19773",
+      "title": "KAOYAN_CH3T30",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=35&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>30. (全国联考2010年)在一棵度为 4 的树  T  中，若有 20 个度为 4 的节点，10 个度为 3 的节点，1 个度为 2 的节点，10 个度为 1 的节点，则树 T 的叶节点个数是(<span class=\"blank\">____</span>)。<br></p><p>A.  41<br></p><p>B.  82<br></p><p>C.  113<br></p><p>D.  122<br></p></div>",
+      "text": "30. (全国联考2010年)在一棵度为 4 的树  T  中，若有 20 个度为 4 的节点，10 个度为 3 的节点，1 个度为 2 的节点，10 个度为 1 的节点，则树 T 的叶节点个数是(____)。\nA.  41\nB.  82\nC.  113\nD.  122",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 36,
+      "questionId": "Q0173",
+      "sourceId": "19731",
+      "title": "KAOYAN_CH3T21",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=36&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>21. 将森林 F 转换为对应的二叉树 T，F 中叶节点的个数等于(<span><span class=\"blank\">____</span></span>)。(全国联考 2014 年)<br></p><p>A.  T 中叶节点的个数<br></p><p>B.  T 中度为 1 的节点个数<br></p><p>C.  T 中左孩子指针为空的节点个数<br></p><p>D.  T 中右孩子指针为空的节点个数<br></p><p><br></p></div>",
+      "text": "21. 将森林 F 转换为对应的二叉树 T，F 中叶节点的个数等于(____)。(全国联考 2014 年)\nA.  T 中叶节点的个数\nB.  T 中度为 1 的节点个数\nC.  T 中左孩子指针为空的节点个数\nD.  T 中右孩子指针为空的节点个数",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 37,
+      "questionId": "Q0154",
+      "sourceId": "19753",
+      "title": "KAOYAN_CH3T10",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=37&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>10. [全国联考 2019 年]若将一棵树 T 转化为对应的二叉树 BT，则下列对 BT 的遍历中，其遍历序列与 T 的后根遍历序列相同的是(<span class=\"blank\">____</span>)。<br><p>A.  先序遍历<br></p><p>B.  中序遍历<br></p><p>C.  后序遍历<br></p><p>D.  按层遍历<br></p></div>",
+      "text": "10. [全国联考 2019 年]若将一棵树 T 转化为对应的二叉树 BT，则下列对 BT 的遍历中，其遍历序列与 T 的后根遍历序列相同的是(____)。\nA.  先序遍历\nB.  中序遍历\nC.  后序遍历\nD.  按层遍历",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 38,
+      "questionId": "Q0176",
+      "sourceId": "19728",
+      "title": "KAOYAN_CH3T24",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=38&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>24. 若 X 是后序线索二叉树中的叶节点，且 X 存在左兄弟节点 Y，则 X 的右线索指向的是(<span><span class=\"blank\">____</span></span>)。<br></p><p>A.  X 的父节点<br></p><p>B.  以 Y 为根的子树的最左下节点<br></p><p>C.  X 的左兄弟节点 Y<br></p><p>D.  以 Y 为根的子树的最右下节点<br></p><p><br></p></div>",
+      "text": "24. 若 X 是后序线索二叉树中的叶节点，且 X 存在左兄弟节点 Y，则 X 的右线索指向的是(____)。\nA.  X 的父节点\nB.  以 Y 为根的子树的最左下节点\nC.  X 的左兄弟节点 Y\nD.  以 Y 为根的子树的最右下节点",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 39,
+      "questionId": "Q0141",
+      "sourceId": "19771",
+      "title": "KAOYAN_CH3T32",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=39&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>32. (全国联考 2009 年)给定二叉树如下图所示。设 N 代表二叉树的根，L 代表根节点的左子树，R 代表根节点的右子树。若遍历后的节点序列是 3,1,7,5,6,2,4，则其遍历方式是(<span class=\"blank\">____</span>)。<br></p><p><img src=\"assets/9d5a2e2fd9a4e41f.png\" alt=\"blob.png\" loading=\"lazy\"></p><p>A.  LRN<br></p><p>B.  NRL<br></p><p>C.  RLN<br></p><p>D.  RNL<br></p></div>",
+      "text": "32. (全国联考 2009 年)给定二叉树如下图所示。设 N 代表二叉树的根，L 代表根节点的左子树，R 代表根节点的右子树。若遍历后的节点序列是 3,1,7,5,6,2,4，则其遍历方式是(____)。\nA.  LRN\nB.  NRL\nC.  RLN\nD.  RNL",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 40,
+      "questionId": "Q0205",
+      "sourceId": "19681",
+      "title": "KAOYAN_CH3T9",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=40&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>已知森林F以及与之对应的二叉树T，若F的先根遍历序列是a,b,c,d,e,f，后根遍历序列是b,a,d,f,e,c，则T的后序遍历序列是<span class=\"blank\">____</span><br>A. b,a,d,f,e,c<br>B. b,d,f,e,c,a<br>C. b,f,e,d,c,a<br>D. f,e,d,c,b,a</p></div></div></div></div>",
+      "text": "已知森林F以及与之对应的二叉树T，若F的先根遍历序列是a,b,c,d,e,f，后根遍历序列是b,a,d,f,e,c，则T的后序遍历序列是____\nA. b,a,d,f,e,c\nB. b,d,f,e,c,a\nC. b,f,e,d,c,a\nD. f,e,d,c,b,a",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 41,
+      "questionId": "Q0142",
+      "sourceId": "19770",
+      "title": "KAOYAN_CH3T33",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=41&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>33. (全国联考 2009 年)已知一棵完全二叉树的第 6 层（设根为第 1 层）有 8 个叶节点，则该完全二叉树的节点个数最多是(<span class=\"blank\">____</span>)。<br></p><p>A.  39<br></p><p>B.  52<br></p><p>C.  111<br></p><p>D.  119<br></p></div>",
+      "text": "33. (全国联考 2009 年)已知一棵完全二叉树的第 6 层（设根为第 1 层）有 8 个叶节点，则该完全二叉树的节点个数最多是(____)。\nA.  39\nB.  52\nC.  111\nD.  119",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 42,
+      "questionId": "Q0143",
+      "sourceId": "19769",
+      "title": "KAOYAN_CH3T34",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=42&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>34. (全国联考 2009 年)将森林转换为对应的二叉树，若在二叉树中，节点u是节点v的父节点的父节点，则在原来的森林中，u 和 v 可能具有的关系是(<span class=\"blank\">____</span>)。<br>I. 父子关系<br>II. 兄弟关系<br>III. u 的父节点与 v 的父节点是兄弟关系<br></p><p>A.  只有 II<br></p><p>B.  I 和 II<br></p><p>C.  I 和 III<br></p><p>D.  I、II 和 III<br></p></div>",
+      "text": "34. (全国联考 2009 年)将森林转换为对应的二叉树，若在二叉树中，节点u是节点v的父节点的父节点，则在原来的森林中，u 和 v 可能具有的关系是(____)。\nI. 父子关系\nII. 兄弟关系\nIII. u 的父节点与 v 的父节点是兄弟关系\nA.  只有 II\nB.  I 和 II\nC.  I 和 III\nD.  I、II 和 III",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 43,
+      "questionId": "Q0208",
+      "sourceId": "19677",
+      "title": "KAOYAN_CH3T6",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=43&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>若森林F对应的二叉树为T，若T的先序遍历序列是a,b,d,c,e,g,f。中序遍历序列是b,d,a,e,g,c,f，则F中树的棵数是<span class=\"blank\">____</span><br>A. 1<br>B. 2<br>C. 3<br>D. 4</p></div></div></div></div>",
+      "text": "若森林F对应的二叉树为T，若T的先序遍历序列是a,b,d,c,e,g,f。中序遍历序列是b,d,a,e,g,c,f，则F中树的棵数是____\nA. 1\nB. 2\nC. 3\nD. 4",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 44,
+      "questionId": "Q0145",
+      "sourceId": "19767",
+      "title": "KAOYAN_CH3T36",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=44&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>36. (暨南大学 2022 年)在含有 N 个节点的线索二叉树中线索的数目为(<span class=\"blank\">____</span>)。<br></p><p>A.  2N<br></p><p>B.  N<br></p><p>C.  N - 1<br></p><p>D.  N + 1<br></p></div>",
+      "text": "36. (暨南大学 2022 年)在含有 N 个节点的线索二叉树中线索的数目为(____)。\nA.  2N\nB.  N\nC.  N - 1\nD.  N + 1",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 45,
+      "questionId": "Q0144",
+      "sourceId": "19768",
+      "title": "KAOYAN_CH3T35",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=45&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>35. (广东财经大学 2022 年)按照满二叉树的编号顺序对深度为 k 的完全二叉树编号，则编号最小的叶节点的编号是(<span class=\"blank\">____</span>)。<br></p><p>A.  <img src=\"assets/475369d0e48f1e7f.png\" alt=\"题目配图\" loading=\"lazy\"> - 1<br></p><p>B.  <img src=\"assets/475369d0e48f1e7f.png\" alt=\"题目配图\" loading=\"lazy\"><br></p><p>C.  <img src=\"assets/98b0c7e63c68c2f4.png\" alt=\"题目配图\" loading=\"lazy\"> + 1<br></p><p>D.  <img src=\"assets/e1a2b4b8da833f22.png\" alt=\"题目配图\" loading=\"lazy\"> - 1<br></p></div>",
+      "text": "35. (广东财经大学 2022 年)按照满二叉树的编号顺序对深度为 k 的完全二叉树编号，则编号最小的叶节点的编号是(____)。\nA.   - 1\nB.  \nC.   + 1\nD.   - 1",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "仅给深度不能确定具体树的最小叶子编号。原答案C应按k≥2时“所有可能树形中的最小可能编号”理解；具体树应使用⌊n/2⌋+1。"
+    },
+    {
+      "number": 46,
+      "questionId": "Q0209",
+      "sourceId": "19676",
+      "title": "KAOYAN_CH3T5",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=46&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>对任意给定的含n个(n&gt;2)字符的有限集合S，用二叉树表示S的哈夫曼编码集和定长编码集，分别得到<span><span><span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>,</mo><msub><mi>T</mi><mn>2</mn></msub></mrow></semantics></math></span></span></span>，则下列说法正确的是<span class=\"blank\">____</span><br>A. <span><span><span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub><mo>,</mo><msub><mi>T</mi><mn>2</mn></msub></mrow></semantics></math></span></span></span>的结点数量相同<br>B. <span><span><span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub></mrow></semantics></math></span></span></span>比<span><span><span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub></mrow></semantics></math></span></span></span>高度更大<br>C. 出现频次不同的字符在<span><span><span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mn>1</mn></msub></mrow></semantics></math></span></span></span>中处于不同的层 <br>D. 出现频次不同的字符在<span><span><span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><msub><mi>T</mi><mn>2</mn></msub></mrow></semantics></math></span></span></span>中处于相同的层</p></div></div></div></div>",
+      "text": "对任意给定的含n个(n>2)字符的有限集合S，用二叉树表示S的哈夫曼编码集和定长编码集，分别得到T1,T2，则下列说法正确的是____\nA. T1,T2的结点数量相同\nB. T1比T2高度更大\nC. 出现频次不同的字符在T1中处于不同的层 \nD. 出现频次不同的字符在T2中处于相同的层",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 47,
+      "questionId": "Q0138",
+      "sourceId": "19774",
+      "title": "KAOYAN_CH3T29",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=47&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>29. (全国联考2010年)下列线索二叉树中（用虚线表示线索），符合后序线索树定义的是(<span class=\"blank\">____</span>)。<br></p><p>A. <img src=\"assets/bac2efc0d3d59970.png\" alt=\"题目配图\" loading=\"lazy\"><br></p><p>B. <img src=\"assets/f188e5feaddd051c.png\" alt=\"题目配图\" loading=\"lazy\"><br></p><p>C. <img src=\"assets/11c8c3610bd9eb9c.png\" alt=\"题目配图\" loading=\"lazy\"><br></p><p>D. <img src=\"assets/f5ea45120c4dfbc7.png\" alt=\"题目配图\" loading=\"lazy\"><br></p></div>",
+      "text": "29. (全国联考2010年)下列线索二叉树中（用虚线表示线索），符合后序线索树定义的是(____)。\nA. \nB. \nC. \nD.",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 48,
+      "questionId": "Q0175",
+      "sourceId": "19729",
+      "title": "KAOYAN_CH3T23",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=48&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>23. 已知二叉树 T 中 6 个叶节点的权分别是 2,3,4,5,6,7，T 的带权（外部）路径长度最小是(<span><span class=\"blank\">____</span></span>)（本题求构建出来的哈夫曼三叉树）<br></p><p>A.  27<br></p><p>B.  46<br></p><p>C.  54<br></p><p>D.  56<br></p><p><br></p></div>",
+      "text": "23. 已知二叉树 T 中 6 个叶节点的权分别是 2,3,4,5,6,7，T 的带权（外部）路径长度最小是(____)（本题求构建出来的哈夫曼三叉树）\nA.  27\nB.  46\nC.  54\nD.  56",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": "题干同时写“二叉树”和括注“哈夫曼三叉树”。原答案46对应三叉构造；二叉构造的最小WPL为68。"
+    },
+    {
+      "number": 49,
+      "questionId": "Q0148",
+      "sourceId": "19764",
+      "title": "KAOYAN_CH2T27",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=49&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>27. 【中国计量大学2019年】在软件的操作过程中，一般都有撤销或返回的操作，如果要实现该功能，必须保存历史操作的信息，应该用什么数据结构来保存这些历史操作信息？(<span class=\"blank\">____</span>)<br></p><p>A.  队列<br></p><p>B.  查找二叉树<br></p><p>C.  有向图<br></p><p>D.  栈<br></p></div>",
+      "text": "27. 【中国计量大学2019年】在软件的操作过程中，一般都有撤销或返回的操作，如果要实现该功能，必须保存历史操作的信息，应该用什么数据结构来保存这些历史操作信息？(____)\nA.  队列\nB.  查找二叉树\nC.  有向图\nD.  栈",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 50,
+      "questionId": "Q0344",
+      "sourceId": "6171",
+      "title": "用它们组成一棵哈夫曼树",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=50&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>设有13个值，用它们组成一棵哈夫曼树，则该哈夫曼树共有<span class=\"blank\">____</span>个结点<br>A.13<br>B.12<br> C.26<br> D.25<br></p></div>",
+      "text": "设有13个值，用它们组成一棵哈夫曼树，则该哈夫曼树共有____个结点\nA.13\nB.12\n C.26\n D.25",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 51,
+      "questionId": "Q0155",
+      "sourceId": "19752",
+      "title": "KAOYAN_CH3T11",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=51&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>11. 对 n 个互不相同的符号进行哈夫曼编码。若生成的哈夫曼树共有 115 个节点，则 n 的值是(<span class=\"blank\">____</span>)。<br><p>A.  56<br></p><p>B.  57<br></p><p>C.  58<br></p><p>D.  60<br></p></div>",
+      "text": "11. 对 n 个互不相同的符号进行哈夫曼编码。若生成的哈夫曼树共有 115 个节点，则 n 的值是(____)。\nA.  56\nB.  57\nC.  58\nD.  60",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 52,
+      "questionId": "Q0156",
+      "sourceId": "19751",
+      "title": "KAOYAN_CH3T12",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=52&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>12. 设一棵非空完全二叉树 T 的所有叶节点均位于同一层，且每个非叶节点都有 2 个子节点。若 T 有 k 个叶节点，则 T 的节点总数是(<span class=\"blank\">____</span>)。<br><p>A.  2k-1<br></p><p>B.  2k<br></p><p>C.  k^2<br></p><p>D.  2^k-1<br></p></div>",
+      "text": "12. 设一棵非空完全二叉树 T 的所有叶节点均位于同一层，且每个非叶节点都有 2 个子节点。若 T 有 k 个叶节点，则 T 的节点总数是(____)。\nA.  2k-1\nB.  2k\nC.  k^2\nD.  2^k-1",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 53,
+      "questionId": "Q0140",
+      "sourceId": "19772",
+      "title": "KAOYAN_CH3T31",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=53&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>31.(全国联考2010年)对 n (n<img src=\"assets/69ba89a9e2c0b387.png\" alt=\"题目配图\" loading=\"lazy\">2)个权值均不相同的字符构造成哈夫曼树，下列关于该哈夫曼树的叙述中，错误的是(</p>)。<br><p>A.  该树一定是一棵完全二叉树<br></p><p>B.  树中一定没有度为 1 的节点<br></p><p>C.  树中两个权值最小的节点一定是兄弟节点<br></p><p>D.  树中任一非叶节点的权值一定不小于下一层任一节点的权值<br></p><span class=\"blank\">____</span></div>",
+      "text": "31.(全国联考2010年)对 n (n2)个权值均不相同的字符构造成哈夫曼树，下列关于该哈夫曼树的叙述中，错误的是(\n)。\nA.  该树一定是一棵完全二叉树\nB.  树中一定没有度为 1 的节点\nC.  树中两个权值最小的节点一定是兄弟节点\nD.  树中任一非叶节点的权值一定不小于下一层任一节点的权值\n____",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 54,
+      "questionId": "Q0119",
+      "sourceId": "19830",
+      "title": "KAOYAN_CH3T50",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=54&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>50.[西北师范大学2014年]在有n个叶子节点的哈夫曼树中，其节点总数为(<span class=\"blank\">____</span>)。<br><p>A. 不确定<br></p><p>B. 2n<br></p><p>C. 2n+1<br></p><p>D. 2n-1<br></p></div>",
+      "text": "50.[西北师范大学2014年]在有n个叶子节点的哈夫曼树中，其节点总数为(____)。\nA. 不确定\nB. 2n\nC. 2n+1\nD. 2n-1",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 55,
+      "questionId": "Q0158",
+      "sourceId": "19749",
+      "title": "KAOYAN_CH3T14",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=55&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>14. 要使一棵非空二叉树的先序序列与中序序列相同，其所有非叶节点须满足的条件是(<span class=\"blank\">____</span>)。<br><p>A.  只有左子树<br></p><p>B.  只有右子树<br></p><p>C.  节点的度均为1<br></p><p>D.  节点的度均为2<br></p></div>",
+      "text": "14. 要使一棵非空二叉树的先序序列与中序序列相同，其所有非叶节点须满足的条件是(____)。\nA.  只有左子树\nB.  只有右子树\nC.  节点的度均为1\nD.  节点的度均为2",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 56,
+      "questionId": "Q0159",
+      "sourceId": "19748",
+      "title": "KAOYAN_CH3T15",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=56&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>15. 已知一棵二叉树的树形如下图所示，其后序序列为 e,a,c,b,d,g,f，树中与节点 a 同层的节点是(<span class=\"blank\">____</span>)。<br></p><p><img src=\"assets/30dcf47f3d36587b.png\" alt=\"image.png\" loading=\"lazy\"></p><p>A.  c<br></p><p>B.  d<br></p><p>C.  f<br></p><p>D.  g<br></p></div>",
+      "text": "15. 已知一棵二叉树的树形如下图所示，其后序序列为 e,a,c,b,d,g,f，树中与节点 a 同层的节点是(____)。\nA.  c\nB.  d\nC.  f\nD.  g",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 57,
+      "questionId": "Q0213",
+      "sourceId": "19669",
+      "title": "KAOYAN_CH3T1",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=57&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><div><div><div><p>在由6个字符组成的字符集<span><span><span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi></mrow></semantics></math></span></span></span>中，各字符出现的频次分别为3,4,5,6,8,10,为<span><span><span><math xmlns=\"http://www.w3.org/1998/Math/MathML\"><semantics><mrow><mi>S</mi></mrow></semantics></math></span></span></span>构造的哈夫曼编码加权平均长度是<span class=\"blank\">____</span><br>A. 2.4<br>B. 2.5<br>C. 2.67<br>D. 2.75</p></div></div></div></div>",
+      "text": "在由6个字符组成的字符集S中，各字符出现的频次分别为3,4,5,6,8,10,为S构造的哈夫曼编码加权平均长度是____\nA. 2.4\nB. 2.5\nC. 2.67\nD. 2.75",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 58,
+      "questionId": "Q0161",
+      "sourceId": "19746",
+      "title": "KAOYAN_CH3T17",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=58&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>17. 若森林 F 有15条边、25个节点，则 F 包含树的个数是(<span class=\"blank\">____</span>)。<br><p>A.  8<br></p><p>B.  9<br></p><p>C.  10<br></p><p>D.  11<br></p></div>",
+      "text": "17. 若森林 F 有15条边、25个节点，则 F 包含树的个数是(____)。\nA.  8\nB.  9\nC.  10\nD.  11",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 59,
+      "questionId": "Q0199",
+      "sourceId": "19689",
+      "title": "KAOYAN_CH3T40",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=59&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>12.[暨南大学2020年] 根据使用频率，为5个字符设计的哈夫曼编码不可能是(<span class=\"blank\">____</span>)。<br></p><p>A.  000,001,010,011,1<br></p><p>B.  000,001,01,10,11<br></p><p>C.  00,100,101,110,111<br></p><p>D.  0000,0001,001,01,1<br></p></div>",
+      "text": "12.[暨南大学2020年] 根据使用频率，为5个字符设计的哈夫曼编码不可能是(____)。\nA.  000,001,010,011,1\nB.  000,001,01,10,11\nC.  00,100,101,110,111\nD.  0000,0001,001,01,1",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "C"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 60,
+      "questionId": "Q0160",
+      "sourceId": "19747",
+      "title": "KAOYAN_CH3T16",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=60&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>16. 已知字符串 {a,b,c,d,e,f,g,h}，若各字符的哈夫曼编码依次是 0100,10,0000,0101,001,011,11,0001，则编码序列 01000110010011110101 的译码结果是(<span class=\"blank\">____</span>)。<br><p>A.  a,c,g,a,b,f,h<br></p><p>B.  a,d,b,a,g,b,b<br></p><p>C.  a,f,b,e,a,g,d<br></p><p>D.  a,f,e,e,f,g,d<br></p></div>",
+      "text": "16. 已知字符串 {a,b,c,d,e,f,g,h}，若各字符的哈夫曼编码依次是 0100,10,0000,0101,001,011,11,0001，则编码序列 01000110010011110101 的译码结果是(____)。\nA.  a,c,g,a,b,f,h\nB.  a,d,b,a,g,b,b\nC.  a,f,b,e,a,g,d\nD.  a,f,e,e,f,g,d",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 61,
+      "questionId": "Q0162",
+      "sourceId": "19745",
+      "title": "KAOYAN_CH3T18",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=61&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>18. 先序序列为 a,b,c,d 的不同二叉树的个数是(<span class=\"blank\">____</span>)。<br><p>A.  13<br></p><p>B.  14<br></p><p>C.  15<br></p><p>D.  16<br></p></div>",
+      "text": "18. 先序序列为 a,b,c,d 的不同二叉树的个数是(____)。\nA.  13\nB.  14\nC.  15\nD.  16",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "B"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 62,
+      "questionId": "Q0171",
+      "sourceId": "19733",
+      "title": "KAOYAN_CH3T19",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=62&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div><p>19. 下列选项给出的是从根分别到达两个叶节点路径上的权值序列，能属于同一棵哈夫曼树的是(<span><span class=\"blank\">____</span></span>)<br></p><p>A.  24,10,5 和 24,10,7<br></p><p>B.  24,10,5 和 24,12,7<br></p><p>C.  24,10,10 和 24,14,11<br></p><p>D.  24,10,5 和 24,14,6<br></p><p><br></p></div>",
+      "text": "19. 下列选项给出的是从根分别到达两个叶节点路径上的权值序列，能属于同一棵哈夫曼树的是(____)\nA.  24,10,5 和 24,10,7\nB.  24,10,5 和 24,12,7\nC.  24,10,10 和 24,14,11\nD.  24,10,5 和 24,14,6",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "D"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    },
+    {
+      "number": 63,
+      "questionId": "Q0157",
+      "sourceId": "19750",
+      "title": "KAOYAN_CH3T13",
+      "url": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=63&courseID=6&assignID=6310&libCenter=false",
+      "bodyHtml": "<div>13. 已知字符集 {a, b, c, d, e, f}，若各字符串出现的次数分别为 6, 3, 8, 2, 10, 4，则对应字符串中的各字符串的哈夫曼编码可能是(<span class=\"blank\">____</span>)。<br><p>A.  00, 1011, 01, 1010, 11, 100<br></p><p>B.  00, 100, 110, 000, 0010, 01<br></p><p>C.  10, 1011, 11, 0011, 00, 010<br></p><p>D.  0011, 10, 11, 0010, 01, 000<br></p></div>",
+      "text": "13. 已知字符集 {a, b, c, d, e, f}，若各字符串出现的次数分别为 6, 3, 8, 2, 10, 4，则对应字符串中的各字符串的哈夫曼编码可能是(____)。\nA.  00, 1011, 01, 1010, 11, 100\nB.  00, 100, 110, 000, 0010, 01\nC.  10, 1011, 11, 0011, 00, 010\nD.  0011, 10, 11, 0010, 01, 000",
+      "answersOnAssignmentPage": null,
+      "referenceAnswers": [
+        "A"
+      ],
+      "answerSource": "原练习题归档中相同平台题目ID的答案，经逐题核对；疑问题见校注。",
+      "reviewNote": ""
+    }
+  ]
+}

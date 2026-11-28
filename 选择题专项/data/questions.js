@@ -3571,7 +3571,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 27,
+          "sourceTitle": "KAOYAN_CH3T46",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=27&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0116",
@@ -3602,7 +3612,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 28,
+          "sourceTitle": "KAOYAN_CH3T47",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=28&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0117",
@@ -3624,7 +3644,7 @@ window.QUESTION_BANK = {
       "knowledgePoints": [
         "DS07-051"
       ],
-      "reviewNote": "",
+      "reviewNote": "当前页面题干缺少主语、比较对象，无法按原文字面唯一推断。结合原归档答案C，按“先序中x在y之前、后序中x在y之后”理解；x为y的祖先。",
       "sourceAnswers": [
         "C"
       ],
@@ -3633,7 +3653,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 29,
+          "sourceTitle": "KAOYAN_CH3T48",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=29&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0118",
@@ -3664,7 +3694,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 30,
+          "sourceTitle": "KAOYAN_CH3T49",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=30&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0119",
@@ -3676,9 +3716,9 @@ window.QUESTION_BANK = {
       "answers": [
         "D"
       ],
-      "explanationHtml": "<p>二叉哈夫曼树没有度1结点，叶子数n₀与度2结点数满足n₀=n₂+1。总数为n₀+n₂=2n₀−1；分别代入题目给定的叶子数即可。</p>",
-      "explanationText": "二叉哈夫曼树没有度1结点，叶子数n₀与度2结点数满足n₀=n₂+1。总数为n₀+n₂=2n₀−1；分别代入题目给定的叶子数即可。",
-      "explanationSource": "整理补充解析",
+      "explanationHtml": "<p>二叉哈夫曼树的内部结点都有两个孩子。由n₀=n₂+1，n个叶子对应n−1个内部结点，总结点数为2n−1，选 D。</p>",
+      "explanationText": "二叉哈夫曼树的内部结点都有两个孩子。由n₀=n₂+1，n个叶子对应n−1个内部结点，总结点数为2n−1，选 D。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "哈夫曼树与编码"
@@ -3695,7 +3735,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 54,
+          "sourceTitle": "KAOYAN_CH3T50",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=54&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0120",
@@ -3726,7 +3776,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 32,
+          "sourceTitle": "KAOYAN_CH3T52",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=32&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0121",
@@ -4249,7 +4309,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 34,
+          "sourceTitle": "KAOYAN_CH3T28",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=34&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0138",
@@ -4280,7 +4350,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 47,
+          "sourceTitle": "KAOYAN_CH3T29",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=47&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0139",
@@ -4292,9 +4372,9 @@ window.QUESTION_BANK = {
       "answers": [
         "B"
       ],
-      "explanationHtml": "<span><p>对于任一棵树，它的节点总数等于总度数加 1。设该树的节点总数为 n，度为 4 的节点个数为 <img src=\"assets/a5cf86b2b82da3c3.png\" alt=\"题目配图\" loading=\"lazy\">，度为 3 的节点个数为 <img src=\"assets/70c26e13fdc16cd4.png\" alt=\"题目配图\" loading=\"lazy\">，度为 2 的节点个数为 <img src=\"assets/3a13a050ed714a73.png\" alt=\"题目配图\" loading=\"lazy\">，度为 1 的节点个数为 <img src=\"assets/24ad706c602013d3.png\" alt=\"题目配图\" loading=\"lazy\">，度为 0 的节点个数为 <img src=\"assets/ef53b4b2ba7dbde8.png\" alt=\"题目配图\" loading=\"lazy\">，并设总度数为k。由此可列出等式n=k+1。其中，n=<img src=\"assets/ef53b4b2ba7dbde8.png\" alt=\"题目配图\" loading=\"lazy\">+<img src=\"assets/24ad706c602013d3.png\" alt=\"题目配图\" loading=\"lazy\">+<img src=\"assets/3a13a050ed714a73.png\" alt=\"题目配图\" loading=\"lazy\">+<img src=\"assets/70c26e13fdc16cd4.png\" alt=\"题目配图\" loading=\"lazy\">+<img src=\"assets/a5cf86b2b82da3c3.png\" alt=\"题目配图\" loading=\"lazy\">=<img src=\"assets/ef53b4b2ba7dbde8.png\" alt=\"题目配图\" loading=\"lazy\">+10+1+10+20=<img src=\"assets/ef53b4b2ba7dbde8.png\" alt=\"题目配图\" loading=\"lazy\">+41，k=<img src=\"assets/ef53b4b2ba7dbde8.png\" alt=\"题目配图\" loading=\"lazy\">×0+<img src=\"assets/24ad706c602013d3.png\" alt=\"题目配图\" loading=\"lazy\">×1+<img src=\"assets/3a13a050ed714a73.png\" alt=\"题目配图\" loading=\"lazy\">×2+<img src=\"assets/70c26e13fdc16cd4.png\" alt=\"题目配图\" loading=\"lazy\">×3+<img src=\"assets/a5cf86b2b82da3c3.png\" alt=\"题目配图\" loading=\"lazy\">×4=<img src=\"assets/ef53b4b2ba7dbde8.png\" alt=\"题目配图\" loading=\"lazy\">×0+10×1+1×2+10×3+20×4=122。整理可得<img src=\"assets/ef53b4b2ba7dbde8.png\" alt=\"题目配图\" loading=\"lazy\">+41=122+1，解得<img src=\"assets/ef53b4b2ba7dbde8.png\" alt=\"题目配图\" loading=\"lazy\">=82，故度为 0 的节点（即叶节点）有 82 个。</p></span>",
-      "explanationText": "对于任一棵树，它的节点总数等于总度数加 1。设该树的节点总数为 n，度为 4 的节点个数为 ，度为 3 的节点个数为 ，度为 2 的节点个数为 ，度为 1 的节点个数为 ，度为 0 的节点个数为 ，并设总度数为k。由此可列出等式n=k+1。其中，n=++++=+10+1+10+20=+41，k=×0+×1+×2+×3+×4=×0+10×1+1×2+10×3+20×4=122。整理可得+41=122+1，解得=82，故度为 0 的节点（即叶节点）有 82 个。",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>设叶子数为n₀。树的边数等于各结点度数之和，也等于总结点数减1，因此n₀=1+Σ(d−1)n_d=1+3×20+2×10+1×1=82，选 B。度为1的结点不改变叶子数。</p>",
+      "explanationText": "设叶子数为n₀。树的边数等于各结点度数之和，也等于总结点数减1，因此n₀=1+Σ(d−1)n_d=1+3×20+2×10+1×1=82，选 B。度为1的结点不改变叶子数。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "结点度数关系"
@@ -4311,7 +4391,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 35,
+          "sourceTitle": "KAOYAN_CH3T30",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=35&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0140",
@@ -4342,7 +4432,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 53,
+          "sourceTitle": "KAOYAN_CH3T31",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=53&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0141",
@@ -4373,7 +4473,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 39,
+          "sourceTitle": "KAOYAN_CH3T32",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=39&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0142",
@@ -4385,9 +4495,9 @@ window.QUESTION_BANK = {
       "answers": [
         "C"
       ],
-      "explanationHtml": "<span><p>如果一棵高度为 h 的二叉树的第 1 层至第 h-1 层的各层节点数都是满的，只有第 h层或是满的，或从右向左连续缺若干个节点，那么这样的二叉树称为完全二叉树。完全二叉树中，存在叶节点的可能是第 h 层，也可能是第 h-1层，因此本题中的完全二叉树的高度为 6 或 7，显然当高度为 7 时，该完全二叉树的节点数最多。第 6 层有 8 个叶节点，则前 6 层是满二叉树，第 7 层缺 8×2=16 个节点。高度为 h 的满二叉树具有 2^h-1 个节点，因此该完全二叉树的节点个数最多是 2^7-1=16=111 。</p></span>",
-      "explanationText": "如果一棵高度为 h 的二叉树的第 1 层至第 h-1 层的各层节点数都是满的，只有第 h层或是满的，或从右向左连续缺若干个节点，那么这样的二叉树称为完全二叉树。完全二叉树中，存在叶节点的可能是第 h 层，也可能是第 h-1层，因此本题中的完全二叉树的高度为 6 或 7，显然当高度为 7 时，该完全二叉树的节点数最多。第 6 层有 8 个叶节点，则前 6 层是满二叉树，第 7 层缺 8×2=16 个节点。高度为 h 的满二叉树具有 2^h-1 个节点，因此该完全二叉树的节点个数最多是 2^7-1=16=111 。",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>要使总结点数最多，让第6层的32个位置全部存在，其中8个为叶子，另外24个各有两个孩子。第7层最多48个结点，前6层共63个，合计63+48=111，选 C。</p>",
+      "explanationText": "要使总结点数最多，让第6层的32个位置全部存在，其中8个为叶子，另外24个各有两个孩子。第7层最多48个结点，前6层共63个，合计63+48=111，选 C。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "完全二叉树性质"
@@ -4404,7 +4514,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 41,
+          "sourceTitle": "KAOYAN_CH3T33",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=41&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0143",
@@ -4416,9 +4536,9 @@ window.QUESTION_BANK = {
       "answers": [
         "B"
       ],
-      "explanationHtml": "<span><p> </p>\n<p>如果节点 u 和节点 v 是父子关系，且节点u是节点v的第二个孩子节点，那么当森林转换为对应的二叉树时，节点u转换成了节点v 的左孩子节点的右孩子节点，即节点u是节点v的父节点的父节点。</p>\n<p>如果节点u和节点v是兄弟关系，且节点u是其父节点的第一个孩子节点，节点v是其父节点的第三个孩子节点，那么当森林转换为对应的二叉树时，节点u转换成了节点v 的右孩子节点的右孩子节点，即节点u是节点v的父节点的父节点。</p>\n<p>如果节点u的父节点与节点v的父节点是兄弟关系，那么当森林转换为对应的二叉树时，节点u和节点v分别在它们各自的左子树中，不在同一条路径上，因此节点u不可能是节点v的父节点的父节点。</p></span>",
-      "explanationText": "如果节点 u 和节点 v 是父子关系，且节点u是节点v的第二个孩子节点，那么当森林转换为对应的二叉树时，节点u转换成了节点v 的左孩子节点的右孩子节点，即节点u是节点v的父节点的父节点。\n如果节点u和节点v是兄弟关系，且节点u是其父节点的第一个孩子节点，节点v是其父节点的第三个孩子节点，那么当森林转换为对应的二叉树时，节点u转换成了节点v 的右孩子节点的右孩子节点，即节点u是节点v的父节点的父节点。\n如果节点u的父节点与节点v的父节点是兄弟关系，那么当森林转换为对应的二叉树时，节点u和节点v分别在它们各自的左子树中，不在同一条路径上，因此节点u不可能是节点v的父节点的父节点。",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>二叉树中u到v的两条边可以是左后右、右后右等。左后右表示先到u的第一个孩子，再到其下一兄弟，因此u与v是父子；右后右表示沿两个兄弟指针，因此u与v是兄弟。若u、v的父结点是兄弟，二者是同辈堂兄弟，不能由这两条孩子/兄弟边得到。故I、II可能，选 B。</p>",
+      "explanationText": "二叉树中u到v的两条边可以是左后右、右后右等。左后右表示先到u的第一个孩子，再到其下一兄弟，因此u与v是父子；右后右表示沿两个兄弟指针，因此u与v是兄弟。若u、v的父结点是兄弟，二者是同辈堂兄弟，不能由这两条孩子/兄弟边得到。故I、II可能，选 B。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "树与森林转换"
@@ -4435,7 +4555,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 42,
+          "sourceTitle": "KAOYAN_CH3T34",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=42&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0144",
@@ -4447,9 +4577,9 @@ window.QUESTION_BANK = {
       "answers": [
         "C"
       ],
-      "explanationHtml": "<span><p>深度为h的完全二叉树中，存在叶节点的可能是第 h层，也可能是第h-1层。本题中，为使叶节点的编号尽可能小，完全二叉树的第 h层只有一个或两个节点，此时第h-1层从左向右第二个节点就是编号最小的叶节点，编号为<img src=\"assets/73f65651a5a6ce02.png\" alt=\"题目配图\" loading=\"lazy\">+1。</p></span>",
-      "explanationText": "深度为h的完全二叉树中，存在叶节点的可能是第 h层，也可能是第h-1层。本题中，为使叶节点的编号尽可能小，完全二叉树的第 h层只有一个或两个节点，此时第h-1层从左向右第二个节点就是编号最小的叶节点，编号为+1。",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>若完全二叉树有n个结点，编号最小的叶子实际为⌊n/2⌋+1。只给深度k不能确定这个具体编号。按原解析“在所有深度为k的完全二叉树中取最小可能编号”的意思，k≥2时n最少为2^(k−1)，得到2^(k−2)+1，对应 C。若末层全满，最小叶子编号是2^(k−1)，所以题干应补充“可能的最小值”。</p>",
+      "explanationText": "若完全二叉树有n个结点，编号最小的叶子实际为⌊n/2⌋+1。只给深度k不能确定这个具体编号。按原解析“在所有深度为k的完全二叉树中取最小可能编号”的意思，k≥2时n最少为2^(k−1)，得到2^(k−2)+1，对应 C。若末层全满，最小叶子编号是2^(k−1)，所以题干应补充“可能的最小值”。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "完全二叉树性质"
@@ -4457,7 +4587,7 @@ window.QUESTION_BANK = {
       "knowledgePoints": [
         "DS07-018"
       ],
-      "reviewNote": "",
+      "reviewNote": "仅给深度不能确定具体树的最小叶子编号。原答案C应按k≥2时“所有可能树形中的最小可能编号”理解；具体树应使用⌊n/2⌋+1。",
       "sourceAnswers": [
         "C"
       ],
@@ -4466,7 +4596,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 45,
+          "sourceTitle": "KAOYAN_CH3T35",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=45&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0145",
@@ -4497,7 +4637,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 44,
+          "sourceTitle": "KAOYAN_CH3T36",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=44&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0146",
@@ -4590,7 +4740,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 49,
+          "sourceTitle": "KAOYAN_CH2T27",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=49&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0149",
@@ -4776,7 +4936,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 37,
+          "sourceTitle": "KAOYAN_CH3T10",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=37&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0155",
@@ -4807,7 +4977,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 51,
+          "sourceTitle": "KAOYAN_CH3T11",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=51&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0156",
@@ -4838,7 +5018,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 52,
+          "sourceTitle": "KAOYAN_CH3T12",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=52&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0157",
@@ -4869,7 +5059,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 63,
+          "sourceTitle": "KAOYAN_CH3T13",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=63&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0158",
@@ -4900,7 +5100,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 55,
+          "sourceTitle": "KAOYAN_CH3T14",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=55&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0159",
@@ -4931,7 +5141,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 56,
+          "sourceTitle": "KAOYAN_CH3T15",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=56&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0160",
@@ -4962,7 +5182,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 60,
+          "sourceTitle": "KAOYAN_CH3T16",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=60&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0161",
@@ -4993,7 +5223,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 58,
+          "sourceTitle": "KAOYAN_CH3T17",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=58&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0162",
@@ -5024,7 +5264,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 61,
+          "sourceTitle": "KAOYAN_CH3T18",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=61&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0163",
@@ -5303,7 +5553,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 62,
+          "sourceTitle": "KAOYAN_CH3T19",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=62&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0172",
@@ -5315,9 +5575,9 @@ window.QUESTION_BANK = {
       "answers": [
         "D"
       ],
-      "explanationHtml": "<span><p>在中序线索化中，某个节点的左线索指向的是其前驱，右线索指向的是其后继。结合图分析，可得 A 选项正确。</p></span>",
-      "explanationText": "在中序线索化中，某个节点的左线索指向的是其前驱，右线索指向的是其后继。结合图分析，可得 A 选项正确。",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>中序遍历为 d,e,b,x,a,c。叶结点 x 的左线索指向中序前驱 b，右线索指向中序后继 a，因此选 D。原归档答案标为 D，但原解析误写为 A；这里按配图纠正解析。</p>",
+      "explanationText": "中序遍历为 d,e,b,x,a,c。叶结点 x 的左线索指向中序前驱 b，右线索指向中序后继 a，因此选 D。原归档答案标为 D，但原解析误写为 A；这里按配图纠正解析。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "线索二叉树"
@@ -5325,7 +5585,7 @@ window.QUESTION_BANK = {
       "knowledgePoints": [
         "DS07-057"
       ],
-      "reviewNote": "",
+      "reviewNote": "原归档的答案D与配图一致，但原解析末句误写“A选项正确”，已补充纠正解析，判题答案未改变。",
       "sourceAnswers": [
         "D"
       ],
@@ -5334,7 +5594,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 8,
+          "sourceTitle": "KAOYAN_CH3T20",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=8&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0173",
@@ -5346,9 +5616,9 @@ window.QUESTION_BANK = {
       "answers": [
         "C"
       ],
-      "explanationHtml": "<span><p>无。</p></span>",
-      "explanationText": "无。",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>采用左孩子、右兄弟转换：二叉树的左指针表示原森林中结点的第一个孩子。原森林叶子没有孩子，恰好对应转换后二叉树中左孩子指针为空的结点，选 C。</p>",
+      "explanationText": "采用左孩子、右兄弟转换：二叉树的左指针表示原森林中结点的第一个孩子。原森林叶子没有孩子，恰好对应转换后二叉树中左孩子指针为空的结点，选 C。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "树与森林转换"
@@ -5365,7 +5635,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 36,
+          "sourceTitle": "KAOYAN_CH3T21",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=36&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0174",
@@ -5408,9 +5688,9 @@ window.QUESTION_BANK = {
       "answers": [
         "B"
       ],
-      "explanationHtml": "<span><p>带权路径长度最小的问题可以通过构造哈夫曼树求解，计算可得最小值为 46。</p></span>",
-      "explanationText": "带权路径长度最小的问题可以通过构造哈夫曼树求解，计算可得最小值为 46。",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>按括注要求构造三叉哈夫曼树。三叉树叶子总数须为奇数，先补一个权0的虚叶，再依次合并0+2+3=5，4+5+5=14，6+7+14=27。最小WPL为5+14+27=46，选 B。若按正文的二叉树理解，合并权为5、9、11、16、27，WPL为68，选项中没有。</p>",
+      "explanationText": "按括注要求构造三叉哈夫曼树。三叉树叶子总数须为奇数，先补一个权0的虚叶，再依次合并0+2+3=5，4+5+5=14，6+7+14=27。最小WPL为5+14+27=46，选 B。若按正文的二叉树理解，合并权为5、9、11、16、27，WPL为68，选项中没有。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "哈夫曼树与编码"
@@ -5428,7 +5708,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 48,
+          "sourceTitle": "KAOYAN_CH3T23",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=48&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0176",
@@ -5440,9 +5730,9 @@ window.QUESTION_BANK = {
       "answers": [
         "A"
       ],
-      "explanationHtml": "<span><p>无</p></span>",
-      "explanationText": "无",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>X有左兄弟Y，说明X是双亲的右孩子。后序先访问Y子树，再访问X子树，最后访问双亲；X自身又是叶子，所以访问X之后立即访问其双亲。右线索指向后序后继，即X的父结点，选 A。</p>",
+      "explanationText": "X有左兄弟Y，说明X是双亲的右孩子。后序先访问Y子树，再访问X子树，最后访问双亲；X自身又是叶子，所以访问X之后立即访问其双亲。右线索指向后序后继，即X的父结点，选 A。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "线索二叉树"
@@ -5459,7 +5749,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 38,
+          "sourceTitle": "KAOYAN_CH3T24",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=38&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0177",
@@ -5490,7 +5790,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 17,
+          "sourceTitle": "KAOYAN_CH3T25",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=17&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0178",
@@ -5502,9 +5812,9 @@ window.QUESTION_BANK = {
       "answers": [
         "C"
       ],
-      "explanationHtml": "<span><p>无</p></span>",
-      "explanationText": "无",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>完全二叉树编号从1开始，最后一个分支结点编号为⌊n/2⌋，其后都是叶子。因此叶子数为n−⌊n/2⌋=768−384=384，选 C。</p>",
+      "explanationText": "完全二叉树编号从1开始，最后一个分支结点编号为⌊n/2⌋，其后都是叶子。因此叶子数为n−⌊n/2⌋=768−384=384，选 C。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "完全二叉树性质"
@@ -5521,7 +5831,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 18,
+          "sourceTitle": "KAOYAN_CH3T26",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=18&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0179",
@@ -5533,9 +5853,9 @@ window.QUESTION_BANK = {
       "answers": [
         "C"
       ],
-      "explanationHtml": "<span><p>无</p></span>",
-      "explanationText": "无",
-      "explanationSource": "原题解析",
+      "explanationHtml": "<p>先序与后序互为逆序，说明树是一条单分支链。每个结点在中序序列所对应的子区间中只能处于首端或末端。C中去掉末尾根1后得到3,2,4，下一层根2位于中间，必须同时具有左右子树，与单链矛盾。</p>",
+      "explanationText": "先序与后序互为逆序，说明树是一条单分支链。每个结点在中序序列所对应的子区间中只能处于首端或末端。C中去掉末尾根1后得到3,2,4，下一层根2位于中间，必须同时具有左右子树，与单链矛盾。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "遍历与树形重建"
@@ -5552,7 +5872,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 20,
+          "sourceTitle": "KAOYAN_CH3T27",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=20&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0180",
@@ -5614,7 +5944,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 1,
+          "sourceTitle": "KAOYAN_CH2T18",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=1&assignID=6310"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0182",
@@ -6079,7 +6419,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 11,
+          "sourceTitle": "KAOYAN_CH3T37",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=11&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0197",
@@ -6110,7 +6460,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 13,
+          "sourceTitle": "KAOYAN_CH3T38",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=13&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0198",
@@ -6141,7 +6501,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 14,
+          "sourceTitle": "KAOYAN_CH3T39",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=14&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0199",
@@ -6172,7 +6542,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 59,
+          "sourceTitle": "KAOYAN_CH3T40",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=59&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0200",
@@ -6203,7 +6583,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 15,
+          "sourceTitle": "KAOYAN_CH3T41",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=15&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0201",
@@ -6225,7 +6615,7 @@ window.QUESTION_BANK = {
       "knowledgePoints": [
         "DS07-014"
       ],
-      "reviewNote": "",
+      "reviewNote": "本题用“满二叉树”指每个分支结点均有两个孩子的正则二叉树。若严格采用课程中所有层均满的定义，500不是2的幂，题设不成立；按题目明示的分支条件选B。",
       "sourceAnswers": [
         "B"
       ],
@@ -6235,7 +6625,17 @@ window.QUESTION_BANK = {
         "C",
         "D",
         "E"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 4,
+          "sourceTitle": "KAOYAN_CH3T42",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=4&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0202",
@@ -6266,7 +6666,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 16,
+          "sourceTitle": "KAOYAN_CH3T43",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=16&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0203",
@@ -6297,7 +6707,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 19,
+          "sourceTitle": "KAOYAN_CH3T44",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=19&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0204",
@@ -6328,7 +6748,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 7,
+          "sourceTitle": "KAOYAN_CH3T45",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=7&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0205",
@@ -6359,7 +6789,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 40,
+          "sourceTitle": "KAOYAN_CH3T9",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=40&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0206",
@@ -6390,7 +6830,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 9,
+          "sourceTitle": "KAOYAN_CH3T8",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=9&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0207",
@@ -6421,7 +6871,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 12,
+          "sourceTitle": "KAOYAN_CH3T7",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=12&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0208",
@@ -6452,7 +6912,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 43,
+          "sourceTitle": "KAOYAN_CH3T6",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=43&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0209",
@@ -6483,7 +6953,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 46,
+          "sourceTitle": "KAOYAN_CH3T5",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=46&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0210",
@@ -6514,7 +6994,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 2,
+          "sourceTitle": "KAOYAN_CH3T4",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=2&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0211",
@@ -6545,7 +7035,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 3,
+          "sourceTitle": "KAOYAN_CH3T3",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=3&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0212",
@@ -6576,7 +7076,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 5,
+          "sourceTitle": "KAOYAN_CH3T2",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=5&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0213",
@@ -6607,7 +7117,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 57,
+          "sourceTitle": "KAOYAN_CH3T1",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=57&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0214",
@@ -7630,7 +8150,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 6,
+          "sourceTitle": "数据结构类型判断",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=6&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0247",
@@ -10654,9 +11184,9 @@ window.QUESTION_BANK = {
       "answers": [
         "D"
       ],
-      "explanationHtml": "<p>二叉哈夫曼树没有度1结点，叶子数n₀与度2结点数满足n₀=n₂+1。总数为n₀+n₂=2n₀−1；分别代入题目给定的叶子数即可。</p>",
-      "explanationText": "二叉哈夫曼树没有度1结点，叶子数n₀与度2结点数满足n₀=n₂+1。总数为n₀+n₂=2n₀−1；分别代入题目给定的叶子数即可。",
-      "explanationSource": "整理补充解析",
+      "explanationHtml": "<p>13个权值对应13个叶子。二叉哈夫曼树没有度1结点，度2结点有13−1=12个，总结点数13+12=25，选 D。</p>",
+      "explanationText": "13个权值对应13个叶子。二叉哈夫曼树没有度1结点，度2结点有13−1=12个，总结点数13+12=25，选 D。",
+      "explanationSource": "整理补充解析（作业逐题核对）",
       "chapter": 7,
       "tags": [
         "哈夫曼树与编码"
@@ -10673,7 +11203,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 50,
+          "sourceTitle": "用它们组成一棵哈夫曼树",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=50&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0345",
@@ -10704,7 +11244,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 21,
+          "sourceTitle": "某二叉树的先序序列和后序序列正好相反",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=21&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0346",
@@ -10735,7 +11285,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 10,
+          "sourceTitle": "一颗完全二叉树上有1001个结点",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=10&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0347",
@@ -10766,7 +11326,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 31,
+          "sourceTitle": "如果将一棵有序树T转换为二叉树B",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=31&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0348",
@@ -10797,7 +11367,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 33,
+          "sourceTitle": "设森林F对应的二叉树为B",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=33&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0349",
@@ -10828,7 +11408,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 22,
+          "sourceTitle": "一棵树度为10",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=22&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0350",
@@ -10859,7 +11449,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 23,
+          "sourceTitle": "若三次树中有a个结点度为1",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=23&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0351",
@@ -10890,7 +11490,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 24,
+          "sourceTitle": "若一棵树有n个结点的树",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=24&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0352",
@@ -10921,7 +11531,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 26,
+          "sourceTitle": "树的性质",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=26&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0353",
@@ -10952,7 +11572,17 @@ window.QUESTION_BANK = {
         "B",
         "C",
         "D"
-      ]
+      ],
+      "assignments": [
+        {
+          "id": "whu-6310",
+          "title": "第7章作业1【选择题】",
+          "number": 25,
+          "sourceTitle": "树的性质",
+          "sourceUrl": "https://cslabcg.whu.edu.cn/assignment/singleOptionList.jsp?proNum=25&courseID=6&assignID=6310&libCenter=false"
+        }
+      ],
+      "answerReviewedAt": "2026-11-28"
     },
     {
       "id": "Q0354",
@@ -12208,7 +12838,7 @@ window.QUESTION_BANK = {
       "note": "原网页归档只保存了编程题标题，没有完整题面或参考代码。"
     }
   ],
-  "version": "2026-11-27.1",
+  "version": "2026-11-28.1",
   "title": "数据结构 · 选择题专项",
   "source": "武汉大学计算机学院专业课一体化平台 · 练习题网页归档",
   "chapters": [
@@ -14819,5 +15449,80 @@ window.QUESTION_BANK = {
       "source": "F4 p36–40",
       "path": "../10排序/README.md#ds10-062"
     }
-  }
+  },
+  "assignments": [
+    {
+      "id": "whu-6310",
+      "title": "第7章作业1【选择题】",
+      "platformAssignmentId": "6310",
+      "url": "https://cslabcg.whu.edu.cn/assignment/index.jsp?assignID=6310",
+      "importedAt": "2026-11-28",
+      "questionIds": [
+        "Q0181",
+        "Q0210",
+        "Q0211",
+        "Q0201",
+        "Q0212",
+        "Q0246",
+        "Q0204",
+        "Q0172",
+        "Q0206",
+        "Q0346",
+        "Q0196",
+        "Q0207",
+        "Q0197",
+        "Q0198",
+        "Q0200",
+        "Q0202",
+        "Q0177",
+        "Q0178",
+        "Q0203",
+        "Q0179",
+        "Q0345",
+        "Q0349",
+        "Q0350",
+        "Q0351",
+        "Q0353",
+        "Q0352",
+        "Q0115",
+        "Q0116",
+        "Q0117",
+        "Q0118",
+        "Q0347",
+        "Q0120",
+        "Q0348",
+        "Q0137",
+        "Q0139",
+        "Q0173",
+        "Q0154",
+        "Q0176",
+        "Q0141",
+        "Q0205",
+        "Q0142",
+        "Q0143",
+        "Q0208",
+        "Q0145",
+        "Q0144",
+        "Q0209",
+        "Q0138",
+        "Q0175",
+        "Q0148",
+        "Q0344",
+        "Q0155",
+        "Q0156",
+        "Q0140",
+        "Q0119",
+        "Q0158",
+        "Q0159",
+        "Q0213",
+        "Q0161",
+        "Q0199",
+        "Q0160",
+        "Q0162",
+        "Q0171",
+        "Q0157"
+      ],
+      "sourceFile": "data/assignments/6310.json"
+    }
+  ]
 };
