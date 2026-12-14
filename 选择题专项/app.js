@@ -1,15 +1,21 @@
 /*
- * 本地选择题练习：固定题号连接题库、练习记录和错题导出。
+ * 选择题练习：固定题号连接题库、练习记录和错题导出。
  * 一批题只在交卷时写入一次历史；刷新可恢复草稿或结果，归档不删除历史。
- * 不依赖网络、构建工具或第三方库。题面HTML来自已清理的题库，用户输入只作文本显示。
+ * 可在本地离线使用，也可直接静态托管。题面HTML来自已清理的题库，用户输入只作文本显示。
  */
 (() => {
   'use strict';
   const bank = window.QUESTION_BANK;
   const main = document.getElementById('main');
   if (!bank) {
-    main.textContent = '题库未载入。请保留完整的“选择题专项”文件夹，并用浏览器打开其中的 index.html。';
+    main.textContent = location.protocol === 'file:' ? '请保留完整的“选择题专项”文件夹并打开 index.html。' : '题库未载入，请检查网络后刷新。';
     return;
+  }
+  const offline = location.protocol === 'file:';
+  const compact = window.matchMedia('(max-width:780px), (max-height:500px) and (pointer:coarse)');
+  const documentHref = path => offline ? path : new URL(path, 'https://github.com/machenxi722/Data-Structure/blob/main/选择题专项/').href;
+  for (const link of document.querySelectorAll('.sidebar-bottom a')) {
+    link.href = documentHref(link.getAttribute('href'));
   }
   const KEY = 'data-structure-choice-progress-v1';
   const BANK_ID = 'whu-practice-398-v1';
@@ -142,21 +148,21 @@
     const archived = questions.filter(q => record(q.id).archived).length;
     const wrong = questions.filter(isWrong).length;
     const s = state.session;
-    const resume = s ? `<div class="resume"><p><strong>${s.submitted?'上次练习结果已保存':'未完成的练习'}</strong>${s.ids.length}道题 · ${s.submitted ? niceDate(s.submittedAt) : `已答${s.ids.filter(id => answered(s,id)).length}道，答案尚未公布`}</p>${button('resume',s.submitted?'查看上次结果':'继续练习','primary')}</div>` : '';
-    main.innerHTML = `<div class="page-heading"><h1>分章练习</h1></div>${resume}
+    const resume = s ? `<div class="resume"><p><strong>${s.submitted?'上次练习结果已保存':'未完成的练习'}</strong>${s.ids.length}道题 · ${s.submitted ? niceDate(s.submittedAt) : `已答 ${s.ids.filter(id => answered(s,id)).length} 道`}</p>${button('resume',s.submitted?'查看上次结果':'继续练习','primary')}</div>` : '';
+    main.innerHTML = `<div class="practice-screen"><div class="page-heading"><h1>分章练习</h1></div>${resume}
       <div class="stats"><div class="stat"><strong>${questions.length}</strong><span>选择题总数</span></div><div class="stat"><strong>${questions.length-archived}</strong><span>待练习</span></div><div class="stat red"><strong>${wrong}</strong><span>错题待复习</span></div><div class="stat positive"><strong>${archived}</strong><span>已归档</span></div></div>
-      <div class="section-head"><h2>章节</h2><span>已归档题不再抽取</span></div>
+      <div class="chapters"><div class="section-head"><h2>章节</h2><span>已归档题不再抽取</span></div>
       <div class="chapter-grid">${bank.chapters.map(c => {
         const group = sourceQuestions().filter(q => q.chapter===c.id), done = group.filter(q => record(q.id).archived).length;
         return `<button type="button" class="chapter-card ${String(c.id)===settings.chapter?'selected':''}" data-chapter="${c.id}" aria-pressed="${String(c.id)===settings.chapter}"><span class="chapter-top"><span>第${c.id}章</span><span>${group.length}题</span></span><strong>${esc(c.title)}</strong><div class="meter"><span style="width:${group.length?done/group.length*100:0}%"></span></div><span class="chapter-bottom"><span>待练 ${group.length-done}</span><span>已归档 ${done}</span></span></button>`;
-      }).join('')}</div>
+      }).join('')}</div></div>
       <section class="panel setup" id="setup"><h2>练习设置</h2><div class="fields">
       <label class="field">题目来源<select id="setup-source" data-setting="source"><option value="all" ${settings.source==='all'?'selected':''}>全部题库</option>${(bank.assignments || []).map(a=>`<option value="${esc(a.id)}" ${settings.source===a.id?'selected':''}>${esc(a.title)}（${a.questionIds.length}题）</option>`).join('')}</select></label>
       <label class="field">练习章节<select id="setup-chapter" data-setting="chapter">${chapterOptions(settings.chapter)}</select></label>
       <label class="field">题目范围<select data-setting="pool" id="setup-pool"><option value="pending" ${settings.pool==='pending'?'selected':''}>全部未归档</option><option value="new" ${settings.pool==='new'?'selected':''}>仅未做过</option><option value="wrong" ${settings.pool==='wrong'?'selected':''}>仅错题</option></select></label>
       <label class="field">每批题量<select data-setting="size" id="setup-size">${['5','10','20','30','50','all'].map(x=>`<option value="${x}" ${settings.size===x?'selected':''}>${x==='all'?'本范围全部':x+'题'}</option>`).join('')}</select></label>
       <label class="field">出题顺序<select data-setting="order" id="setup-order"><option value="random" ${settings.order==='random'?'selected':''}>随机抽题</option><option value="source" ${settings.order==='source'?'selected':''}>原题顺序</option></select></label></div>
-      <div class="setup-bottom"><p class="hint">当前可练 <strong>${practicePool().length}</strong> 题 · 不足一批时全部抽取</p>${button('start','开始练习','primary',practicePool().length?'':'disabled')}</div></section>
+      <div class="setup-bottom"><p class="hint">当前可练 <strong>${practicePool().length}</strong> 题</p>${button('start','开始练习','primary',practicePool().length?'':'disabled')}</div></section></div>
       `;
   }
   function startBatch(ids) {
@@ -177,11 +183,40 @@
     if (!s) { main.innerHTML=empty('还没有练习批次','先选好章节和题量，就可以开始。'); return; }
     if (s.submitted) { renderResults(); return; }
     const id=s.ids[s.index], q=byId.get(id), count=s.ids.filter(id=>answered(s,id)).length;
-    main.innerHTML=`<div class="batch-top"><h1>答题</h1>${button('practice','暂存并返回','small')}</div><div class="batch-layout">
-      <article class="panel question-panel"><div class="q-meta"><span class="pill positive">${s.index+1} / ${s.ids.length}</span><span>${q.id}</span><span>第${q.chapter}章 ${esc(chapterName(q.chapter))}</span><span class="push">${q.answers.length===1?'单选题':q.answers.length+'空 · 每空单选'}</span>${q.reviewNote?'<span class="pill amber">原题有校注，交卷后可见</span>':''}</div>
-      ${q.assignments?.length?`<p class="source-note">${esc(assignmentLabel(q))}</p>`:''}<div class="question-body">${q.bodyHtml}</div><div class="answer-area">${q.answers.map((_,i)=>`<fieldset><legend>${q.answers.length>1?'第'+(i+1)+'空：':'选择你的答案'}（参照题面选项）</legend><div class="options">${q.options.map(a=>`<label class="option"><input type="radio" name="answer-${i}" value="${a}" data-answer-index="${i}" ${s.answers[id][i]===a?'checked':''}><span>${a}</span></label>`).join('')}</div></fieldset>`).join('')}</div>
-      <div class="batch-controls">${button('prev','上一题','',s.index===0?'disabled':'')}${button('clear-answer','清除本题选择','link')}${button('next',s.index===s.ids.length-1?'已到最后一题':'下一题','primary',s.index===s.ids.length-1?'disabled':'')}</div></article>
-      <aside class="panel answer-map"><h2>本批答题卡</h2><p class="hint" id="batch-count">已答 ${count} / ${s.ids.length}</p><div class="number-grid">${s.ids.map((key,i)=>`<button type="button" class="${i===s.index?'current ':''}${answered(s,key)?'answered':''}" data-jump="${i}" aria-label="第${i+1}题，${answered(s,key)?'已答':'未答'}" ${i===s.index?'aria-current="step"':''}>${i+1}</button>`).join('')}</div><div class="progress-line"><span id="batch-progress" style="width:${count/s.ids.length*100}%"></span></div>${button('submit','交卷并判题','primary submit-btn')}<p class="hint" style="margin-top:14px">交卷前不显示答案。多空题全部答对才计正确。</p></aside></div>`;
+    const last = s.index === s.ids.length - 1;
+    main.innerHTML=`<div class="batch-top"><h1>第 ${s.index+1} 题 <small>/ ${s.ids.length}</small></h1>${button('practice','暂存并返回','small')}</div><div class="batch-layout">
+      <article class="panel question-panel"><div class="q-meta"><span class="pill positive">${q.id}</span><span>第${q.chapter}章 ${esc(chapterName(q.chapter))}</span><span class="push">${q.answers.length===1?'单选题':q.answers.length+'空 · 每空单选'}</span>${q.reviewNote?'<span class="pill amber">有校注</span>':''}</div>
+      ${q.assignments?.length?`<p class="source-note">${esc(assignmentLabel(q))}</p>`:''}<div class="question-body">${q.bodyHtml}</div><div class="answer-area">
+        <div class="answer-heading">选择答案${button('clear-answer','清除选择','link small')}</div>
+        ${q.answers.map((_,i)=>`<fieldset><legend class="${q.answers.length===1?'sr-only':''}">${q.answers.length>1?'第'+(i+1)+'空':'选择答案'}</legend><div class="options">${q.options.map(a=>`<label class="option"><input type="radio" name="answer-${i}" value="${a}" data-answer-index="${i}" ${s.answers[id][i]===a?'checked':''}><span>${a}</span></label>`).join('')}</div></fieldset>`).join('')}</div>
+      <div class="batch-controls">
+        ${button('prev','上一题','',s.index===0?'disabled':'')}
+        ${button('show-map',`<span>答题卡</span><small id="map-count">已答 ${count}/${s.ids.length}</small>`,'map-trigger','aria-haspopup="dialog"')}
+        ${last?button('submit','交卷','primary'):button('next','下一题','primary')}
+      </div></article>
+      <aside class="panel answer-map" id="answer-map"><div class="map-heading"><h2>答题卡</h2>${button('hide-map','关闭','small')}</div><p class="hint" id="batch-count">已答 ${count} / ${s.ids.length}</p><div class="number-grid">${s.ids.map((key,i)=>`<button type="button" class="${i===s.index?'current ':''}${answered(s,key)?'answered':''}" data-jump="${i}" aria-label="第${i+1}题，${answered(s,key)?'已答':'未答'}" ${i===s.index?'aria-current="step"':''}>${i+1}</button>`).join('')}</div><div class="progress-line"><span id="batch-progress" style="width:${count/s.ids.length*100}%"></span></div>${button('submit','交卷并判题','primary submit-btn')}<p class="hint" style="margin-top:14px">多空题全部答对才计正确。</p></aside></div>
+      <dialog id="map-dialog" aria-label="答题卡"></dialog>`;
+  }
+  // 手机弹窗与桌面侧栏共用答题卡，选题和交卷沿用同一套事件处理。
+  function showMap() {
+    const dialog = $('map-dialog'), map = $('answer-map');
+    if (!dialog || !map || dialog.open) return;
+    dialog.append(map);
+    dialog.addEventListener('close', () => {
+      if (dialog.isConnected) main.querySelector('.batch-layout').append(map);
+    }, {once:true});
+    dialog.onclick = event => { if (event.target === dialog) dialog.close(); };
+    dialog.showModal();
+    map.querySelector('.current')?.scrollIntoView({block:'nearest'});
+  }
+  function goToQuestion(index) {
+    const s = state.session;
+    if (!s || s.submitted || index < 0 || index >= s.ids.length) return;
+    s.index = index;
+    save();
+    renderSession();
+    main.focus({preventScroll:true});
+    window.scrollTo({top:0});
   }
   function updateAnswer(index,value) {
     const s=state.session;
@@ -190,6 +225,7 @@
     save();
     const count=s.ids.filter(id=>answered(s,id)).length;
     $('batch-count').textContent=`已答 ${count} / ${s.ids.length}`;
+    $('map-count').textContent=`已答 ${count}/${s.ids.length}`;
     $('batch-progress').style.width=count/s.ids.length*100+'%';
     const item=main.querySelector(`[data-jump="${s.index}"]`);
     item.classList.toggle('answered',answered(s,s.ids[s.index]));
@@ -212,7 +248,7 @@
   function answerText(a) { return a?.length ? a.map(x=>x||'未答').join(' / ') : '未作答'; }
   function knowledgeHtml(q) {
     const points=q.knowledgePoints.map(id=>({id,...bank.knowledgePoints[id]})).filter(x=>x.title);
-    return `<details class="knowledge"><summary>知识点 · ${q.tags.map(esc).join('、')}</summary>${points.length?'<ul>'+points.map(p=>`<li><a href="${esc(p.path)}" target="_blank" rel="noopener">${p.id}</a> · ${esc(p.title)}<br><span class="muted">课件：${esc(p.source)}</span></li>`).join('')+'</ul>':'<p>此题为扩展主题，暂不绑定现有考点编号。</p>'}</details>`;
+    return `<details class="knowledge"><summary>知识点 · ${q.tags.map(esc).join('、')}</summary>${points.length?'<ul>'+points.map(p=>`<li><a href="${esc(documentHref(p.path))}" target="_blank" rel="noopener">${p.id}</a> · ${esc(p.title)}<br><span class="muted">课件：${esc(p.source)}</span></li>`).join('')+'</ul>':'<p>此题为扩展主题，暂不绑定现有考点编号。</p>'}</details>`;
   }
   function reviewCard(q,{open=false,answer=null,correct=null}={}) {
     const r=record(q.id), h=historyStats(q.id), last=h.last;
@@ -245,7 +281,10 @@
     const list=libraryQuestions(archive);
     main.innerHTML=`<div class="page-heading"><div><h1>${archive?'已归档':'错题本'}</h1><p>${archive?'归档题不再抽取，可恢复练习。':'答错且未归档的题目；复练答对后可归档。'}</p></div><div class="actions">${archive?'':button('practice-library','练习当前错题','primary',list.length?'':'disabled')}</div></div>
       <div class="filters"><label class="field">章节<select id="library-chapter">${chapterOptions(libraryFilter.chapter)}</select></label><label class="field search-field">查找题目<input type="search" id="library-search" placeholder="题号、题面、知识点或自己的笔记" value="${esc(libraryFilter.search)}"></label></div>
-      <div class="section-head"><h2>筛选结果 · ${list.length}题</h2>${archive?'':`<div class="actions">${button('export-library-json','导出 JSON','small',list.length?'':'disabled')}${button('export-library-html','导出含图网页','small',list.length?'':'disabled')}</div>`}</div>
+      <div id="library-results">${libraryResults(archive,list)}</div>`;
+  }
+  function libraryResults(archive,list) {
+    return `<div class="section-head"><h2>筛选结果 · ${list.length}题</h2>${archive?'':`<div class="actions">${button('export-library-json','导出 JSON','small',list.length?'':'disabled')}${button('export-library-html','导出含图网页','small',list.length?'':'disabled')}</div>`}</div>
       ${list.length?list.slice(0,libraryFilter.limit).map(q=>reviewCard(q)).join(''):empty(archive?'这里暂时没有归档题':'当前没有匹配的错题',archive?'在判题结果中将已掌握的题归档，就会出现在这里。':'可以继续分章练习，或调整章节与搜索条件。')}
       ${list.length>libraryFilter.limit?button('more',`再显示30题（还剩${list.length-libraryFilter.limit}题）`):''}`;
   }
@@ -254,12 +293,13 @@
   }
   function renderData() {
     main.innerHTML=`<div class="page-heading"><div><h1>导出与备份</h1><p>导出错题，或备份与恢复练习进度。</p></div></div>
-      <div class="export-grid"><section class="panel"><h2>导出错题题库</h2><p class="muted">包含题面与图片、原答案、解析、知识点、全部作答历史和你的笔记。</p><div class="fields" style="grid-template-columns:1fr 1fr"><label class="field">章节<select id="export-chapter">${chapterOptions()}</select></label><label class="field">错题范围<select id="export-scope"><option value="active">当前错题（未归档）</option><option value="ever">所有曾错题（含已归档）</option></select></label></div><div class="actions" style="margin-top:20px">${button('export-json','导出 JSON','primary')}${button('export-html','导出含图网页')}</div><p class="hint" style="margin-top:15px">JSON适合后续分析；网页包含图片，可离线阅读或打印。导出的是所选范围全部题目。</p></section>
+      <div class="export-grid"><section class="panel"><h2>导出错题题库</h2><p class="muted">包含题面与图片、原答案、解析、知识点、全部作答历史和你的笔记。</p><div class="fields"><label class="field">章节<select id="export-chapter">${chapterOptions()}</select></label><label class="field">错题范围<select id="export-scope"><option value="active">当前错题（未归档）</option><option value="ever">所有曾错题（含已归档）</option></select></label></div><div class="actions" style="margin-top:20px">${button('export-json','导出 JSON','primary')}${button('export-html','导出含图网页')}</div><p class="hint" style="margin-top:15px">JSON适合后续分析；网页包含图片，可离线阅读或打印。导出的是所选范围全部题目。</p></section>
       <section class="panel"><h2>完整进度备份</h2><p class="muted">保存所有作答历史、归档状态、笔记和当前练习草稿。题库本身随项目文件保存。</p><div class="actions">${button('backup','导出完整备份','primary')}<label class="btn file-button">导入备份<input type="file" id="import-backup" accept=".json,application/json" aria-label="选择完整进度备份 JSON 文件"></label></div><p class="hint" style="margin-top:15px">导入会替换当前进度，确认后会先下载当前进度的备份。错题题库导出文件不能当作完整备份导入。</p></section></div>
       <div class="data-note">将错题JSON附在聊天中，即可按知识点分析错因；图题可另附含图网页。</div>
-      <section class="panel" style="margin-top:22px"><h2>关于本机记录</h2><p class="muted">记录仅保存在当前浏览器。换浏览器、换电脑、移动网页路径或清理浏览器数据后，可能读不到原进度；请定期导出完整备份。本系统没有云同步。</p><p class="source-note">题库版本 ${esc(bank.version)} · ${questions.length}道选择题 + ${bank.supplementary.length}道补充题 · ${(bank.assignments || []).length}份作业题组</p>${button('reset','清空本机练习进度','danger small')}</section>`;
+      <section class="panel" style="margin-top:22px"><h2>关于本机记录</h2><p class="muted">记录仅保存在当前浏览器。更换手机或浏览器前，请先导出完整备份，再到新设备导入。清理浏览器数据会丢失进度。</p><p class="source-note">题库版本 ${esc(bank.version)} · ${questions.length}道选择题 + ${bank.supplementary.length}道补充题 · ${(bank.assignments || []).length}份作业题组</p>${button('reset','清空本机练习进度','danger small')}</section>`;
   }
   function render() {
+    document.body.classList.toggle('solving', location.hash === '#session' && !!state.session && !state.session.submitted);
     nav(); storageStatus();
     switch(location.hash.slice(1)) {
       case 'session':renderSession();break;
@@ -288,6 +328,32 @@
     });
     return mediaPromise;
   }
+  // 在线导出只读取本次错题用到的图。双击本地 HTML 时沿用离线图片包。
+  async function exportMedia(list) {
+    const paths = new Set();
+    for (const q of list) {
+      for (const match of (q.bodyHtml+q.explanationHtml).matchAll(/src="(assets\/[^"]+)"/g)) paths.add(match[1]);
+    }
+    const media = offline && paths.size ? await ensureMedia() : null;
+    const needed = {};
+    for (const path of paths) {
+      if (media) {
+        if (!media[path]) throw new Error('缺少配图：'+path);
+        needed[path] = media[path];
+      } else {
+        const response = await fetch(path);
+        if (!response.ok) throw new Error('配图未载入，请联网重试。');
+        const blob = await response.blob();
+        needed[path] = await new Promise((resolve,reject)=>{
+          const reader = new FileReader();
+          reader.onload = () => resolve(reader.result);
+          reader.onerror = () => reject(new Error('配图读取失败。'));
+          reader.readAsDataURL(blob);
+        });
+      }
+    }
+    return needed;
+  }
   function exportQuestions() {
     const chapter=$('export-chapter')?.value || 'all', scope=$('export-scope')?.value || 'active';
     return questions.filter(q=>historyStats(q.id).wrong>0 && (scope==='ever'||!record(q.id).archived) && (chapter==='all'||q.chapter===Number(chapter)));
@@ -296,11 +362,7 @@
     if (!list.length) {notify('此范围暂无错题可导出。');return;}
     notify('正在整理题面、解析和配图…');
     try {
-      const media=await ensureMedia(), needed={};
-      for (const q of list) for (const path of (q.bodyHtml+q.explanationHtml).matchAll(/src="(assets\/[^"]+)"/g)) {
-        if (!media[path[1]]) throw new Error('缺少配图：'+path[1]);
-        needed[path[1]]=media[path[1]];
-      }
+      const needed=await exportMedia(list);
       const rows=list.map(q=>{
         const r=record(q.id),h=historyStats(q.id);
         return {...q,chapterTitle:chapterName(q.chapter),knowledgeDetails:q.knowledgePoints.map(id=>({id,...bank.knowledgePoints[id]})),practice:{attempts:h.attempts,wrongCount:h.wrong,correctCount:h.correct,archived:r.archived,note:r.note,lastAnswer:h.last?.answer,history:r.history}};
@@ -338,22 +400,33 @@
   }
   main.addEventListener('click',event=>{
     const chapter=event.target.closest('[data-chapter]');
-    if(chapter) {settings.chapter=chapter.dataset.chapter;renderPractice();$('setup-chapter').focus({preventScroll:true});return;}
+    if(chapter) {
+      settings.chapter=chapter.dataset.chapter;
+      renderPractice();
+      if (compact.matches) $('setup').scrollIntoView({block:'start'});
+      else $('setup-chapter').focus({preventScroll:true});
+      return;
+    }
     const jump=event.target.closest('[data-jump]');
-    if(jump && state.session && !state.session.submitted) {state.session.index=Number(jump.dataset.jump);save();renderSession();return;}
+    if(jump) {goToQuestion(Number(jump.dataset.jump));return;}
     const target=event.target.closest('[data-action]');
     if(!target || target.disabled) return;
     const action=target.dataset.action;
     if(['practice','wrong'].includes(action)) {go(action);return;}
     if(action==='start') startFromSettings();
     else if(action==='resume') go('session');
+    else if(action==='show-map') showMap();
+    else if(action==='hide-map') $('map-dialog').close();
     else if(action==='submit') submitBatch();
     else if(action==='prev'||action==='next') {
       const s=state.session;if(!s||s.submitted) return;
-      s.index=Math.max(0,Math.min(s.ids.length-1,s.index+(action==='prev'?-1:1)));save();renderSession();
+      goToQuestion(s.index+(action==='prev'?-1:1));
     } else if(action==='clear-answer') {
       const s=state.session;if(!s||s.submitted) return;
-      s.answers[s.ids[s.index]]=byId.get(s.ids[s.index]).answers.map(()=> '');save();renderSession();
+      for (const input of main.querySelectorAll('[data-answer-index]:checked')) {
+        input.checked=false;
+        updateAnswer(Number(input.dataset.answerIndex),'');
+      }
     } else if(action==='archive-one'||action==='restore') archiveOne(target.dataset.id,action==='restore');
     else if(action==='archive-correct') {
       const s=state.session;if(!s?.submitted) return;
@@ -387,20 +460,37 @@
   main.addEventListener('input',event=>{
     const e=event.target;
     if(e.dataset.note) {editableRecord(e.dataset.note).note=e.value;save();}
-    else if(e.id==='library-search') {
-      const cursor=e.selectionStart;
-      libraryFilter.search=e.value;libraryFilter.limit=30;renderLibrary(location.hash==='#archive');
-      const input=$('library-search');input.focus({preventScroll:true});
-      if(cursor!==null) {try{input.setSelectionRange(cursor,cursor);}catch{ /* Some browsers do not expose selection on search inputs. */ }}
-    }
+    else if(e.id==='library-search' && !event.isComposing) filterLibrary(e.value);
   });
+  // 保留输入框和输入法会话，搜索时只更新结果列表。
+  function filterLibrary(value) {
+    if (libraryFilter.search === value) return;
+    libraryFilter.search=value;
+    libraryFilter.limit=30;
+    const archive=location.hash==='#archive', list=libraryQuestions(archive);
+    $('library-results').innerHTML=libraryResults(archive,list);
+    const practice=main.querySelector('[data-action="practice-library"]');
+    if (practice) practice.disabled=!list.length;
+  }
+  main.addEventListener('compositionend',event=>{
+    if (event.target.id==='library-search') filterLibrary(event.target.value);
+  });
+  function zoomImage(enlarged) {
+    $('image-viewport').classList.toggle('magnified',enlarged);
+    $('zoom-image').textContent=enlarged?'还原':'放大';
+    $('image-viewport').scrollTo(0,0);
+  }
   main.addEventListener('click',event=>{
     if(event.target.tagName==='IMG') {
+      zoomImage(false);
       $('large-image').src=event.target.src;$('large-image').alt=event.target.alt||'题目配图';$('image-dialog').showModal();
     }
   });
+  for (const control of [$('zoom-image'),$('large-image')]) {
+    control.addEventListener('click',()=>zoomImage(!$('image-viewport').classList.contains('magnified')));
+  }
   $('close-image').addEventListener('click',()=>$('image-dialog').close());
   $('image-dialog').addEventListener('click',event=>{if(event.target===$('image-dialog')) $('image-dialog').close();});
-  window.addEventListener('hashchange',()=>{render();main.focus({preventScroll:true});});
+  window.addEventListener('hashchange',()=>{render();main.focus({preventScroll:true});window.scrollTo({top:0});});
   render();
 })();
